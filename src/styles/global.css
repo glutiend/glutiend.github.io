@@ -20,7 +20,7 @@
 
   --on-surface: #141923;
   --on-surface-variant: #465061;
-  --text-tertiary: #6E798B;
+  --text-tertiary: #525D6F;
 
   --card-border: rgba(20, 40, 80, 0.05);
   --card-shadow: 0 1px 2px rgba(15, 35, 70, 0.04), 0 8px 24px rgba(15, 35, 70, 0.03);
@@ -77,7 +77,7 @@ html.dark {
 
   --on-surface: #DCE1E8;
   --on-surface-variant: #9BA3B0;
-  --text-tertiary: #6E7685;
+  --text-tertiary: #8E97A6;
 
   --card-border: rgba(255, 255, 255, 0.055);
   --card-shadow: none;
@@ -592,7 +592,7 @@ html.dark .theme-icon-dark { display: inline-block; color: var(--primary); }
   font-weight: 600; line-height: 1.48; letter-spacing: -0.025em;
 }
 .w-word {
-  display: inline-block; opacity: 0.16; transform: translateY(3px);
+  display: inline-block; opacity: 0.58; transform: translateY(3px);
   transition: opacity 0.16s linear, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: opacity, transform;
 }
