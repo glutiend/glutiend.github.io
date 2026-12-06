@@ -1,0 +1,17 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section class="wave-statement" id="wave-section">
+  <div class="container">
+    <p class="wave-copy" id="wave-copy">
+      {copy.wave.beforeAccent}<span class="w-accent">{copy.wave.accent}</span>{copy.wave.afterAccent}
+    </p>
+  </div>
+</section>

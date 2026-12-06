@@ -1,0 +1,65 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section id="privacy" class="privacy-section">
+  <div class="container">
+    <div class="section-divider privacy-divider"></div>
+
+    <div class="reveal" style="max-width:600px;">
+      <span class="eyebrow">{copy.privacy.eyebrow}</span>
+      <h2 style="font-size:clamp(1.9rem,3.5vw,2.75rem); font-weight:800; letter-spacing:-0.03em; line-height:1.1; margin-bottom:12px;">
+        {copy.privacy.title}
+      </h2>
+      <p style="font-size:1.04rem; color:var(--on-surface-variant);">
+        {copy.privacy.subtitle}
+      </p>
+    </div>
+
+    <div class="privacy-grid-3" id="privacy-grid">
+      <div class="priv-col reveal">
+        <div class="priv-col-head">
+          <div class="priv-col-icon">
+            <svg class="draw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path pathLength="1" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle pathLength="1" cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+          <h3>{copy.privacy.cols[0].title}</h3>
+        </div>
+        <p>{copy.privacy.cols[0].desc}</p>
+      </div>
+
+      <div class="priv-col reveal d1">
+        <div class="priv-col-head">
+          <div class="priv-col-icon">
+            <svg class="draw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path pathLength="1" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3>{copy.privacy.cols[1].title}</h3>
+        </div>
+        <p>{copy.privacy.cols[1].desc}</p>
+      </div>
+
+      <div class="priv-col reveal d2">
+        <div class="priv-col-head">
+          <div class="priv-col-icon">
+            <svg class="draw-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect pathLength="1" x="3" y="11" width="18" height="11" rx="2" />
+              <path pathLength="1" d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+          </div>
+          <h3>{copy.privacy.cols[2].title}</h3>
+        </div>
+        <p>{copy.privacy.cols[2].desc}</p>
+      </div>
+    </div>
+  </div>
+</section>

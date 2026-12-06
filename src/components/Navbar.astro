@@ -1,0 +1,60 @@
+---
+import { LOCALES, LOCALE_ORDER, type LandingCopy, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  copy: LandingCopy;
+}
+
+const { locale, copy } = Astro.props;
+const currentMeta = LOCALES[locale];
+---
+
+<div class="navbar-veil" aria-hidden="true"></div>
+
+<nav class="navbar" id="navbar">
+  <a href="#" class="brand" aria-label="GlutiEnd">
+    <img src="/assets/logo/logo-ext-light.svg" alt="" class="brand-logo logo-extended-light" />
+    <img src="/assets/logo/logo-ext-dark.svg" alt="" class="brand-logo logo-extended-dark" />
+    <img src="/assets/logo/logo-light.svg" alt="" class="brand-logo brand-logo-compact logo-compact-light" />
+    <img src="/assets/logo/logo-dark.svg" alt="" class="brand-logo brand-logo-compact logo-compact-dark" />
+  </a>
+
+  <div class="nav-actions">
+    <div class="lang-wrap">
+      <button id="lang-btn" class="nav-lang-btn" aria-expanded="false">
+        <span translate="no" style="--icon: url('/assets/icons/language.svg'); font-size: 15px;" class="svg-icon" aria-hidden="true"></span>
+        <span>{currentMeta.shortLabel}</span>
+      </button>
+      <div class="lang-menu" id="lang-menu" inert>
+        {LOCALE_ORDER.map((loc) => {
+          const item = LOCALES[loc];
+          const isActive = loc === locale;
+          return isActive ? (
+            <div class="lang-option active">
+              <span>{item.nativeName}</span>
+              <span translate="no" style="--icon: url('/assets/icons/check.svg'); font-size: 15px;" class="svg-icon" aria-hidden="true"></span>
+            </div>
+          ) : (
+            <a href={item.path} class="lang-option">{item.nativeName}</a>
+          );
+        })}
+      </div>
+    </div>
+
+    <button id="theme-toggle" class="nav-icon-btn" aria-label={copy.navbar.toggleThemeAria}>
+      <span translate="no" style="--icon: url('/assets/icons/dark_mode.svg'); font-size: 17px;" class="svg-icon theme-icon-light" aria-hidden="true"></span>
+      <span translate="no" style="--icon: url('/assets/icons/light_mode.svg'); font-size: 17px;" class="svg-icon theme-icon-dark" aria-hidden="true"></span>
+    </button>
+
+    <div class="nav-cta-slot">
+      <div class="nav-cta-clip">
+        <a href="https://glutiend.github.io/webapp/" class="nav-cta">
+          <span translate="no" style="--icon: url('/assets/icons/globe.svg'); font-size: 15px;" class="svg-icon" aria-hidden="true"></span>
+          <span class="nav-cta-full">{copy.navbar.ctaFull}</span>
+          <span class="nav-cta-short">{copy.navbar.ctaShort}</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>

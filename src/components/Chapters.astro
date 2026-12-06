@@ -1,0 +1,103 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+const { ch1, ch2, ch3 } = copy.chapters;
+---
+
+<section id="how-it-works" class="chapters-section">
+  <div class="container chapter-list">
+
+    <div class="chapter-row">
+      <div class="chapter-copy reveal">
+        <span class="eyebrow">{ch1.eyebrow}</span>
+        <h2>{ch1.title}</h2>
+        <p set:html={ch1.bodyHtml} />
+      </div>
+
+      <div class="chapter-visual reveal d1">
+        <div class="sheen-card ui-card" id="sweep-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="font-weight:700; font-size:1.05rem;">{ch1.cardTitle}</div>
+              <div style="font-size:0.8rem; color:var(--text-tertiary);">{ch1.cardSub}</div>
+            </div>
+            <span class="pill p-warn">{ch1.badge}</span>
+          </div>
+
+          <div class="ing-sweep-box">
+            {ch1.tokens.water}, <span class="sweep-tok" data-kind="safe" data-delay="0">{ch1.tokens.wheatStarch}</span>,
+            <span class="sweep-tok" data-kind="safe" data-delay="180">{ch1.tokens.buckwheat}</span>,
+            <span class="sweep-tok" data-kind="safe" data-delay="360">{ch1.tokens.riceMalt}</span>,
+            {ch1.tokens.sunflowerOil}, <span class="sweep-tok" data-kind="bad" data-delay="540">{ch1.tokens.weizenmehl}</span>,
+            <span class="sweep-tok" data-kind="bad" data-delay="720">{ch1.tokens.barleyMalt}</span>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter-row reverse">
+      <div class="chapter-copy reveal">
+        <span class="eyebrow">{ch2.eyebrow}</span>
+        <h2>{ch2.title}</h2>
+        <p>{ch2.body}</p>
+      </div>
+
+      <div class="chapter-visual reveal d1">
+        <div class="sheen-card ui-card" id="settings-card">
+          <div style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--primary); margin-bottom:6px;">
+            {ch2.cardEyebrow}
+          </div>
+          {ch2.rows.map((row, idx) => (
+            <div class="settings-row">
+              <div>
+                <strong>{row.title}</strong>
+                <span>{row.desc}</span>
+              </div>
+              <div class="m3-sw" id={`ch-sw-${idx + 1}`}></div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <div class="chapter-row">
+      <div class="chapter-copy reveal">
+        <span class="eyebrow">{ch3.eyebrow}</span>
+        <h2>{ch3.title}</h2>
+        <p>{ch3.body}</p>
+      </div>
+
+      <div class="chapter-visual reveal d1">
+        <div class="sheen-card ui-card" id="contrib-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+            <div>
+              <div style="font-weight:700; font-size:1.05rem;">{ch3.cardTitle}</div>
+              <div style="font-size:0.8rem; color:var(--text-tertiary);">{ch3.cardSub}</div>
+            </div>
+            <span class="pill p-unk contrib-badge" id="contrib-badge" data-badge-done={ch3.badgeDone}>{ch3.badgeInitial}</span>
+          </div>
+
+          <div class="contrib-steps">
+            <div class="contrib-rail"><div class="contrib-rail-fill" id="contrib-rail-fill"></div></div>
+
+            {ch3.steps.map((stepText, idx) => (
+              <div class="contrib-step" id={`cs-${idx + 1}`}>
+                <span class="c-num">
+                  <span class="n-txt">{idx + 1}</span>
+                  <span class="n-chk"><span translate="no" style="--icon: url('/assets/icons/check.svg'); font-size: 13px;" class="svg-icon" aria-hidden="true"></span></span>
+                </span>
+                <span>{stepText}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>

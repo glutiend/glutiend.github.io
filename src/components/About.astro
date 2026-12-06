@@ -1,0 +1,42 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section class="about-section">
+  <div class="container-narrow">
+    <div class="v3-shell" id="about-shell">
+      <div class="v3-aura"></div>
+
+      <div class="ge-stage">
+        <button type="button" class="ge-circle ge-g" id="circle-g" aria-label={copy.about.ariaCircleG}>G</button>
+
+        <button type="button" class="ge-circle ge-e" id="circle-e" aria-label={copy.about.ariaCircleE} aria-expanded="false">
+          <span class="ge-hand-wrap">
+            <span id="waving-icon" translate="no" style="--icon: url('/assets/icons/waving_hand.svg'); font-size: 27px;" class="svg-icon" aria-hidden="true"></span>
+          </span>
+          <span class="ge-letter-e">E</span>
+        </button>
+      </div>
+
+      <div class="z-stack">
+        <div class="z-layer z-front">
+          <span class="eyebrow">{copy.about.frontEyebrow}</span>
+          <p class="letter-text">{copy.about.frontQuote}</p>
+          <div class="letter-sub">{copy.about.frontSub}</div>
+        </div>
+
+        <div class="z-layer z-secret">
+          <span class="eyebrow eyebrow-secret">{copy.about.secretEyebrow}</span>
+          <p class="letter-text">{copy.about.secretQuote}</p>
+          <div class="letter-sub">{copy.about.secretSub}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

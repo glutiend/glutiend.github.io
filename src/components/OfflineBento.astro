@@ -1,0 +1,37 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section id="offline" class="offline-section">
+  <div class="container">
+    <div class="section-center-head reveal">
+      <span class="eyebrow">{copy.offline.eyebrow}</span>
+      <h2>{copy.offline.title}</h2>
+      <p>{copy.offline.subtitle}</p>
+    </div>
+
+    <div class="offline-bento" id="offline-grid">
+      {copy.offline.cards.map((card) => (
+        <article class="off-card">
+          <div class="off-top">
+            <h3>{card.title}</h3>
+            <span class="off-size" data-start={card.start} data-end={card.end}>~{card.end} MB</span>
+          </div>
+          <p class="off-desc">{card.desc}</p>
+          <div class="off-footer">
+            <div class="off-track" aria-hidden="true"><div class="off-fill" style={`width: ${card.widthPct}%;`}></div></div>
+            <span class="off-tier">{card.tier}</span>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <p class="offline-note reveal">{copy.offline.note}</p>
+  </div>
+</section>

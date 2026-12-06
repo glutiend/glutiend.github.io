@@ -1,0 +1,26 @@
+---
+import { LOCALES, type LandingCopy, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  copy: LandingCopy;
+}
+
+const { locale, copy } = Astro.props;
+const meta = LOCALES[locale];
+---
+
+<footer class="footer">
+  <div class="container">
+    <div class="section-divider"></div>
+    <div class="footer-inner">
+      <div style="font-weight:700; color:var(--on-surface); font-size:0.95rem;">GlutiEnd</div>
+      <div class="footer-links">
+        <a href={meta.termsUrl}>{copy.footer.terms}</a>
+        <a href={meta.privacyUrl}>{copy.footer.privacy}</a>
+        <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">{copy.footer.openFoodFacts}</a>
+      </div>
+      <p>{copy.footer.copyright}</p>
+    </div>
+  </div>
+</footer>

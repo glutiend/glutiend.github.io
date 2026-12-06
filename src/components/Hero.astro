@@ -1,0 +1,97 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<header class="hero" id="hero">
+  <div class="hero-bloom-stage" id="hero-bloom-stage">
+    <div class="bloom-orb orb-1"></div>
+    <div class="bloom-orb orb-2"></div>
+    <div class="bloom-orb orb-3"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero-copy" id="hero-copy">
+      <h1 class="reveal">{copy.hero.titleLine1}<br />{copy.hero.titleLine2}</h1>
+      <p class="hero-sub reveal d1">{copy.hero.subtitle}</p>
+
+      <div class="cta-row reveal d2" id="hero-cta-row">
+        <a href="https://glutiend.github.io/webapp/" class="btn-primary">
+          <span translate="no" style="--icon: url('/assets/icons/globe.svg'); font-size: 18px;" class="svg-icon" aria-hidden="true"></span>
+          {copy.hero.ctaWebApp}
+        </a>
+        <a href="#download" class="btn-secondary">
+          <span translate="no" style="--icon: url('/assets/icons/android.svg'); font-size: 18px;" class="svg-icon" aria-hidden="true"></span>
+          {copy.hero.ctaDownload}
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-device-wrap" id="hero-phone">
+      <div class="reveal d3">
+        <div class="android-chassis">
+          <div class="android-screen" id="full-scanner-container">
+            <div class="android-statusbar">
+              <span class="punch-hole"></span>
+            </div>
+
+            <div id="front-ui" class="hero-screen-content">
+              <div class="hero-center-stage">
+                <div class="hero-scanner-shell">
+                  <div class="scanner-head">
+                    <div class="scanner-title">{copy.hero.scannerTitle}</div>
+                    <div class="scanner-sub">{copy.hero.scannerSub}</div>
+                  </div>
+
+                  <div class="cam-view">
+                    <div class="cam-bg" aria-hidden="true"></div>
+                    <div class="c-mark cm-1"></div><div class="c-mark cm-2"></div>
+                    <div class="c-mark cm-3"></div><div class="c-mark cm-4"></div>
+                    <div id="dynamic-barcode-wrapper" class="barcode-tag barcode-enter">
+                      <div id="dynamic-barcode-lines" class="barcode-lines"></div>
+                    </div>
+                    <div id="scanner-laser" class="scan-beam"></div>
+                  </div>
+
+                  <div class="or-sep"><span></span>{copy.hero.orSeparator}<span></span></div>
+
+                  <div class="manual-bar">
+                    <div class="manual-pill">
+                      <span translate="no" style="--icon: url('/assets/icons/barcode_scanner.svg'); font-size: 15px;" class="svg-icon" aria-hidden="true"></span>
+                      <span>{copy.hero.manualEntry}</span>
+                    </div>
+                    <div class="manual-go">
+                      <span translate="no" style="--icon: url('/assets/icons/chevron_right.svg'); font-size: 16px;" class="svg-icon" aria-hidden="true"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="phone-bottom-nav">
+                <div class="pb-item active"><span class="pb-pill"><span translate="no" style="--icon: url('/assets/icons/barcode_scanner.svg'); font-size: 13px;" class="svg-icon" aria-hidden="true"></span></span><span>{copy.hero.navScan}</span></div>
+                <div class="pb-item"><span class="pb-pill"><span translate="no" style="--icon: url('/assets/icons/history.svg'); font-size: 13px;" class="svg-icon" aria-hidden="true"></span></span><span>{copy.hero.navHistory}</span></div>
+                <div class="pb-item"><span class="pb-pill"><span translate="no" style="--icon: url('/assets/icons/report.svg'); font-size: 13px;" class="svg-icon" aria-hidden="true"></span></span><span>{copy.hero.navReports}</span></div>
+                <div class="pb-item"><span class="pb-pill"><span translate="no" style="--icon: url('/assets/icons/settings.svg'); font-size: 13px;" class="svg-icon" aria-hidden="true"></span></span><span>{copy.hero.navSettings}</span></div>
+              </div>
+            </div>
+
+            <div id="success-overlay" class="success-overlay-enter">
+              <div class="success-icon">
+                <span translate="no" style="--icon: url('/assets/icons/check.svg'); font-size: 42px;" class="svg-icon" aria-hidden="true"></span>
+              </div>
+              <div class="success-title">{copy.hero.successTitle}</div>
+              <div class="success-sub">{copy.hero.successSub}</div>
+            </div>
+
+            <div class="android-gesture-bar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

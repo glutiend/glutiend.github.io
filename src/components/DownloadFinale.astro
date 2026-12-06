@@ -1,0 +1,35 @@
+---
+import type { LandingCopy } from '../i18n';
+
+interface Props {
+  copy: LandingCopy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section id="download" class="finale">
+  <div class="gradient-bloom-stage">
+    <div class="bloom-orb orb-1" id="orb-1"></div>
+    <div class="bloom-orb orb-2" id="orb-2"></div>
+    <div class="bloom-orb orb-3" id="orb-3"></div>
+  </div>
+
+  <div class="container" style="position:relative; z-index:2;">
+    <span translate="no" style="--icon: url('/assets/icons/install_mobile.svg');" class="svg-icon finale-icon reveal" aria-hidden="true"></span>
+    <span class="eyebrow reveal d1" style="display:block;">{copy.download.eyebrow}</span>
+    <h2 class="reveal d2">{copy.download.title}</h2>
+    <p class="reveal d3" style="font-size:1.05rem; color:var(--on-surface-variant); max-width:500px; margin:0 auto 32px;">
+      {copy.download.subtitle}
+    </p>
+
+    <div class="cta-row reveal d4" style="justify-content:center; margin-bottom:0;">
+      <a href="https://github.com/glutiend/webapp/releases/latest/download/GlutiEnd.apk" download="GlutiEnd.apk" class="btn-primary">
+        <span translate="no" style="--icon: url('/assets/icons/android.svg'); font-size: 20px;" class="svg-icon" aria-hidden="true"></span>
+        {copy.download.cta}
+      </a>
+    </div>
+
+    <p class="legal-footnote" set:html={copy.download.legalHtml} />
+  </div>
+</section>

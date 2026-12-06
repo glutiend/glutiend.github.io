@@ -1,0 +1,53 @@
+---
+import '../styles/global.css';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — GlutiEnd</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#1E5FA8" />
+  <link rel="icon" href="/assets/logo/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="/assets/logo/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <script is:inline>
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+      if (!('theme' in localStorage)) {
+        document.documentElement.classList.toggle('dark', e.matches);
+      }
+    });
+  </script>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center text-center px-6">
+  <span
+    style="--icon: url('/assets/icons/search_off.svg'); font-size: 5.5rem; color: var(--primary); margin-bottom: 1.5rem;"
+    class="svg-icon"
+    translate="no"
+    aria-hidden="true"
+  ></span>
+  <h1 style="font-size: clamp(2.75rem, 6vw, 4rem); font-weight: 800; letter-spacing: -0.04em; line-height: 1.05; margin-bottom: 0.75rem;">
+    404
+  </h1>
+  <h2 style="font-size: 1.45rem; font-weight: 700; margin-bottom: 1rem;">
+    Page not found
+  </h2>
+  <p style="font-size: 1.04rem; color: var(--on-surface-variant); max-width: 28rem; margin-bottom: 2rem;">
+    The page you are looking for doesn't exist or has been moved.
+  </p>
+
+  <a href="/" class="btn-primary">
+    <span style="--icon: url('/assets/icons/home.svg'); font-size: 18px;" class="svg-icon" translate="no" aria-hidden="true"></span>
+    Return to Home
+  </a>
+</body>
+</html>

@@ -1,0 +1,101 @@
+---
+import '../styles/global.css';
+import { LOCALES, LOCALE_ORDER, type LandingCopy, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  copy: LandingCopy;
+}
+
+const { locale, copy } = Astro.props;
+const meta = LOCALES[locale];
+const siteBase = 'https://glutiend.github.io';
+const canonicalUrl = `${siteBase}${meta.path}`;
+const priceCurrency = locale === 'en' ? 'USD' : 'EUR';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'GlutiEnd',
+  inLanguage: locale,
+  url: canonicalUrl,
+  description: copy.seo.jsonLdDescription,
+  applicationCategory: 'HealthAndFitnessApplication',
+  operatingSystem: 'Web, Android',
+  offers: {
+    '@type': 'Offer',
+    price: '0.00',
+    priceCurrency,
+  },
+  featureList: copy.seo.featureList,
+  termsOfService: `${siteBase}${meta.termsUrl}`,
+  privacyPolicy: `${siteBase}${meta.privacyUrl}`,
+};
+---
+
+<!DOCTYPE html>
+<html lang={locale}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="W4m6-Cg3xkpEOSg0rzPIgE6C3gl7yw95aOWXSdd87gM" />
+
+  <title>{copy.seo.title}</title>
+  <meta name="description" content={copy.seo.description} />
+  <meta name="keywords" content={copy.seo.keywords} />
+  <meta name="author" content="Emanuele Ciotola" />
+  <meta name="theme-color" content="#1E5FA8" />
+
+  <link rel="icon" href="/assets/logo/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="/assets/logo/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/assets/logo/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="canonical" href={canonicalUrl} />
+  {LOCALE_ORDER.map((loc) => (
+    <link rel="alternate" hreflang={loc} href={`${siteBase}${LOCALES[loc].path}`} />
+  ))}
+  <link rel="alternate" hreflang="x-default" href={`${siteBase}/`} />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content={meta.ogLocale} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:title" content={copy.seo.ogTitle} />
+  <meta property="og:description" content={copy.seo.ogDescription} />
+  <meta property="og:image" content={`${siteBase}/assets/images/seo-banner.png`} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image" content={`${siteBase}/assets/images/seo-banner-square.png`} />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="800" />
+  <meta property="og:image:type" content="image/png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={copy.seo.twitterTitle} />
+  <meta name="twitter:description" content={copy.seo.twitterDescription} />
+  <meta name="twitter:image" content={`${siteBase}/assets/images/seo-banner.png`} />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+  <script is:inline>
+    document.documentElement.classList.add('js');
+    if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+      if (!('theme' in localStorage)) {
+        document.documentElement.classList.toggle('dark', e.matches);
+      }
+    });
+  </script>
+</head>
+<body>
+  <slot />
+  <script>
+    import '../scripts/main';
+  </script>
+</body>
+</html>
