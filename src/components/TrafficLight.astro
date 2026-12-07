@@ -19,31 +19,31 @@ const safeDefault = copy.traffic.verdictData.safe;
 
         <div class="traffic-list">
           <button type="button" class="traffic-row reveal active" data-verdict="safe" aria-pressed="true">
-            <div class="t-circle" style="background:var(--safe-bg); color:var(--safe-solid);">
+            <div class="t-circle">
               <span translate="no" style="--icon: url('/assets/icons/check_circle.svg'); font-size: 22px;" class="svg-icon" aria-hidden="true"></span>
             </div>
             <div>
-              <h3 style="color:var(--safe-solid);">{copy.traffic.rows.safe.title}</h3>
+              <h3>{copy.traffic.rows.safe.title}</h3>
               <p>{copy.traffic.rows.safe.desc}</p>
             </div>
           </button>
 
           <button type="button" class="traffic-row reveal d1" data-verdict="uncertain" aria-pressed="false">
-            <div class="t-circle" style="background:var(--uncertain-bg); color:var(--uncertain-solid);">
+            <div class="t-circle">
               <span translate="no" style="--icon: url('/assets/icons/warning.svg'); font-size: 22px;" class="svg-icon" aria-hidden="true"></span>
             </div>
             <div>
-              <h3 style="color:var(--uncertain-solid);">{copy.traffic.rows.uncertain.title}</h3>
+              <h3>{copy.traffic.rows.uncertain.title}</h3>
               <p>{copy.traffic.rows.uncertain.desc}</p>
             </div>
           </button>
 
           <button type="button" class="traffic-row reveal d2" data-verdict="forbidden" aria-pressed="false">
-            <div class="t-circle" style="background:var(--unsafe-bg); color:var(--unsafe-solid);">
+            <div class="t-circle">
               <span translate="no" style="--icon: url('/assets/icons/cancel.svg'); font-size: 22px;" class="svg-icon" aria-hidden="true"></span>
             </div>
             <div>
-              <h3 style="color:var(--unsafe-solid);">{copy.traffic.rows.forbidden.title}</h3>
+              <h3>{copy.traffic.rows.forbidden.title}</h3>
               <p>{copy.traffic.rows.forbidden.desc}</p>
             </div>
           </button>
@@ -52,11 +52,11 @@ const safeDefault = copy.traffic.verdictData.safe;
         <div class="unknown-divider reveal d3">
           <span class="unknown-tag-label">{copy.traffic.rows.unknownLabel}</span>
           <button type="button" class="traffic-row" data-verdict="unknown" aria-pressed="false">
-            <div class="t-circle" style="background:var(--unknown-bg); color:var(--unknown-solid);">
+            <div class="t-circle">
               <span translate="no" style="--icon: url('/assets/icons/help.svg'); font-size: 22px;" class="svg-icon" aria-hidden="true"></span>
             </div>
             <div>
-              <h3 style="color:var(--unknown-solid);">{copy.traffic.rows.unknown.title}</h3>
+              <h3>{copy.traffic.rows.unknown.title}</h3>
               <p>{copy.traffic.rows.unknown.desc}</p>
             </div>
           </button>
@@ -75,7 +75,7 @@ const safeDefault = copy.traffic.verdictData.safe;
             </div>
 
             <div class="pv-body" id="pv-body">
-              <div class="pv-circle" id="pv-circle" style="background:var(--safe-bg); color:var(--safe-solid);">
+              <div class="pv-circle" id="pv-circle">
                 <span translate="no" style="--icon: url('/assets/icons/check_circle.svg'); font-size: 36px;" class="svg-icon" aria-hidden="true"></span>
               </div>
               <div id="pv-status" class="pv-status-title">{safeDefault.status}</div>
@@ -86,7 +86,7 @@ const safeDefault = copy.traffic.verdictData.safe;
                   <span translate="no" style="--icon: url('/assets/icons/leaderboard.svg'); font-size: 14px;" class="svg-icon" aria-hidden="true"></span>
                   <span>{copy.traffic.previewLabels.verdict}</span>
                 </span>
-                <div id="pv-verdict" style="font-size:0.82rem; font-weight:600;">{safeDefault.verdict}</div>
+                <div id="pv-verdict" class="pv-card-text">{safeDefault.verdict}</div>
               </div>
 
               <div class="pv-lactose-card is-hidden" id="pv-lactose">
@@ -94,7 +94,7 @@ const safeDefault = copy.traffic.verdictData.safe;
                   <span translate="no" style="--icon: url('/assets/icons/water_drop.svg'); font-size: 14px;" class="svg-icon" aria-hidden="true"></span>
                   <span>{copy.traffic.previewLabels.lactoseAlert}</span>
                 </span>
-                <div id="pv-lactose-text" style="font-size:0.82rem; font-weight:600;"></div>
+                <div id="pv-lactose-text" class="pv-card-text"></div>
               </div>
 
               <div class="dp-subbox">
@@ -102,11 +102,11 @@ const safeDefault = copy.traffic.verdictData.safe;
                   <span translate="no" style="--icon: url('/assets/icons/science.svg'); font-size: 14px;" class="svg-icon" aria-hidden="true"></span>
                   <span>{copy.traffic.previewLabels.ingredients}</span>
                 </span>
-                <div id="pv-ingredients" style="font-size:0.8rem; font-weight:500; line-height:1.54;" set:html={safeDefault.ingredientsHtml} />
+                <div id="pv-ingredients" class="pv-ingredients-text" set:html={safeDefault.ingredientsHtml} />
               </div>
             </div>
 
-            <div class="android-gesture-bar" style="margin-top:8px;"></div>
+            <div class="android-gesture-bar pv-gesture-bar"></div>
           </div>
         </div>
 
