@@ -33,10 +33,15 @@ const currentMeta = LOCALES[locale];
           return isActive ? (
             <div class="lang-option active">
               <span>{item.nativeName}</span>
-              <span translate="no" style="--icon: url('/assets/icons/check.svg'); font-size: 15px;" class="svg-icon" aria-hidden="true"></span>
+              <span class="lang-radio" aria-hidden="true">
+                <span translate="no" style="--icon: url('/assets/icons/check.svg'); font-size: 13px;" class="svg-icon"></span>
+              </span>
             </div>
           ) : (
-            <a href={item.path} class="lang-option">{item.nativeName}</a>
+            <a href={item.path} class="lang-option">
+              <span>{item.nativeName}</span>
+              <span class="lang-radio" aria-hidden="true"></span>
+            </a>
           );
         })}
       </div>
