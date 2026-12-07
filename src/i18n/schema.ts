@@ -141,7 +141,6 @@ export interface LandingCopy {
       bodyHtml: string;
       cardTitle: string;
       cardSub: string;
-      badge: string;
       tokens: {
         water: string;
         wheatStarch: string;

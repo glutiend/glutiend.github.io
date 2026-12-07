@@ -12,17 +12,17 @@ export const it: LandingCopy = {
       'Scansiona il codice a barre per scoprire subito glutine, tracce di contaminazione o lattosio. Creata per la tua salute. 100% Gratis, anche offline.',
     twitterTitle: 'GlutiEnd — Mangiare Sicuro, Semplificato',
     twitterDescription:
-      'Verifica glutine, lattosio e additivi in oltre 15 lingue. Modalità offline, zero pubblicità, massima privacy.',
+      'Verifica glutine, lattosio e additivi in oltre 15 lingue. Modalità offline, gratis e senza pubblicità.',
     jsonLdDescription:
       'Scansiona i codici a barre degli alimenti per scoprire istantaneamente la presenza di glutine, tracce di contaminazione, additivi sospetti o lattosio in oltre 15 lingue. Gratuita, utilizzabile offline e senza pubblicità.',
     featureList: [
       'Scansione codici a barre alimentari',
       'Integrazione database Open Food Facts',
-      'Cataloghi offline regionali completi (Gluten-Free, EuroCore, AmericaCore, GlobalTop)',
+      'Cataloghi offline regionali completi (Solo Celiachia, Europa Core, Americhe Core, Mondiale Top)',
       'Analisi ingredienti multilingua in oltre 15 lingue',
       'Filtro glutine e tracce rigoroso per celiaci',
       'Rilevamento intolleranza al lattosio',
-      'Valutazione a semaforo (Sicuro, Incerto, Vietato, Sconosciuto)',
+      'Valutazione a semaforo (Sicuro, Incerto, Vietato, Ignoto)',
       'Zero pubblicità e massima privacy',
     ],
   },
@@ -35,7 +35,7 @@ export const it: LandingCopy = {
     titleLine1: 'Lo scanner alimentare',
     titleLine2: 'pensato per proteggerti.',
     subtitle:
-      'Controlla all’istante glutine nascosto, tracce di contaminazione e lattosio. Nessuna pubblicità, nessun tracciamento—100% gratis, anche offline.',
+      'Verifica all\'istante se i prodotti contengono glutine, additivi sospetti o lattosio. Nessuna pubblicità, nessun tracciamento. 100% gratuito, anche offline.',
     ctaWebApp: 'Avvia WebApp',
     ctaDownload: 'Scarica App',
     scannerTitle: 'Scansiona Prodotto',
@@ -51,41 +51,41 @@ export const it: LandingCopy = {
   },
   wave: {
     beforeAccent:
-      'Molte app alimentari si fermano a una banale ricerca per parole chiave. Ignorano gli avvisi sulle tracce, vanno in allarme su ingredienti sicuri o bloccano la modalità offline dietro un abbonamento. ',
-    accent: 'GlutiEnd è progettata diversamente.',
+      'La tua tranquillità non è un dettaglio. Meriti di scegliere cosa mettere nel carrello in totale sicurezza, ma con la stessa leggerezza di chiunque altro. ',
+    accent: 'GlutiEnd è qui per questo.',
     afterAccent:
-      ' Legge oltre 15 lingue, è rigorosa per impostazione predefinita e funziona completamente offline—gratis per sempre.',
+      ' Legge oltre 15 lingue, è rigoroso per impostazione predefinita e funziona completamente anche quando sei offline, gratis.',
   },
   traffic: {
     eyebrow: 'Indicatori di Sicurezza',
     title: 'Semplice come un semaforo.',
-    lead: 'Tocca un verdetto qui sotto per vedere come GlutiEnd riassume gli ingredienti—e mostra gli avvisi Lattosio solo quando sono presenti latticini.',
+    lead: 'Leggere le liste degli ingredienti può essere faticoso. GlutiEnd trasforma dati complessi in tre indicatori chiari e universali.',
     rows: {
       safe: {
         title: 'Sicuro',
-        desc: 'Dicitura certificata senza glutine, ingredienti verificati puliti o categoria naturalmente priva.',
+        desc: 'Certificazione senza glutine, ingredienti verificati e sicuri o naturalmente privi di glutine.',
       },
       uncertain: {
         title: 'Incerto',
-        desc: 'Avena non certificata, additivi ambigui, discrepanze nelle diciture o segnalazioni attive degli utenti.',
+        desc: 'Avena non certificata, additivi dubbi, informazioni contrastanti in etichetta o segnalazioni degli utenti.',
       },
       forbidden: {
         title: 'Vietato',
-        desc: 'Contiene cereali con glutine o allergeni—e «può contenere tracce» con il Filtro Rigoroso attivo.',
+        desc: 'Contiene ingredienti o allergeni con glutine. Con Filtro Rigido attivo rileva anche possibili tracce.',
       },
-      unknownLabel: 'Quando mancano le informazioni sull’etichetta',
+      unknownLabel: 'Quando mancano le informazioni',
       unknown: {
-        title: 'Sconosciuto',
-        desc: 'Testo degli ingredienti o tag insufficienti. GlutiEnd non indovina mai Sicuro in assenza di dati.',
+        title: 'Ignoto',
+        desc: 'Nessuna informazione attendibile sul prodotto. GlutiEnd non indovina mai in assenza di dati.',
       },
     },
     previewLabels: {
-      verdict: 'Verdetto',
+      verdict: 'Valutazione',
       lactoseAlert: 'Avviso Lattosio',
       ingredients: 'Ingredienti',
     },
     lactoseCaptionHtml:
-      'Se attiva nelle Impostazioni, l’<strong>Intolleranza al Lattosio</strong> appare come scheda aggiuntiva dentro qualsiasi verdetto quando vengono rilevati latticini.',
+      'Se attivato dalle Impostazioni, l’<strong>Avviso Lattosio</strong> compare come scheda aggiuntiva nell\'analisi di qualsiasi prodotto contenente latticini.',
     disclaimerHtml:
       'GlutiEnd è uno strumento puramente informativo e <strong>non sostituisce il parere medico</strong>. Le valutazioni si basano sui dati collaborativi del database Open Food Facts. Sei <strong>l’unico responsabile</strong> della verifica diretta delle etichette fisiche prima dell’acquisto e del consumo.',
     verdictData: {
@@ -95,8 +95,8 @@ export const it: LandingCopy = {
         bg: 'var(--safe-bg)',
         iconPath: '/assets/icons/check_circle.svg',
         product: 'Fiocchi d’Avena Senza Glutine',
-        verdict: 'Adatto ai celiaci • Certificato GF',
-        ingredientsHtml: '100% fiocchi d’avena biologici <span class="pill p-safe">senza glutine</span>.',
+        verdict: 'Certificato Senza Glutine.',
+        ingredientsHtml: '100% fiocchi d’avena biologici.',
         lactose: null,
       },
       uncertain: {
@@ -105,44 +105,43 @@ export const it: LandingCopy = {
         bg: 'var(--uncertain-bg)',
         iconPath: '/assets/icons/warning.svg',
         product: 'Biscotti Artigianali all’Avena',
-        verdict: 'Avena non certificata e additivi dubbi',
+        verdict: 'Potrebbe contenere glutine.',
         ingredientsHtml:
-          'Farina di riso, <span class="pill p-warn">fiocchi d’avena</span>, <span class="pill p-warn">amido modificato</span>, burro.',
-        lactose: 'Contiene burro',
+          'Farina di riso, <span class="pill p-warn">fiocchi d’avena</span>, <span class="pill p-warn">amido modificato</span>, <span class="pill p-lac">burro</span>.',
+        lactose: 'Contiene burro.',
       },
       forbidden: {
         status: 'VIETATO',
         solid: 'var(--unsafe-solid)',
         bg: 'var(--unsafe-bg)',
         iconPath: '/assets/icons/cancel.svg',
-        product: 'Barretta ai Cereali Classica',
-        verdict: 'Contiene cereali con glutine',
+        product: 'Barretta ai Cereali',
+        verdict: 'Contiene glutine.',
         ingredientsHtml:
-          'Fiocchi di mais, <span class="pill p-bad">malto d’orzo</span>, <span class="pill p-bad">farina di frumento</span>, siero di latte.',
-        lactose: 'Contiene siero di latte in polvere',
+          'Fiocchi di mais, <span class="pill p-bad">malto d’orzo</span>, <span class="pill p-bad">farina di frumento</span>, <span class="pill p-lac">siero di latte</span>.',
+        lactose: 'Contiene siero di latte.',
       },
       unknown: {
-        status: 'SCONOSCIUTO',
+        status: 'IGNOTO',
         solid: 'var(--unknown-solid)',
         bg: 'var(--unknown-bg)',
         iconPath: '/assets/icons/help.svg',
-        product: 'Prodotto Non Censito',
-        verdict: 'Informazioni sull’etichetta insufficienti',
+        product: 'Prodotto Sconosciuto',
+        verdict: 'Informazioni insufficienti.',
         ingredientsHtml:
-          '<span class="pill p-unk">Nessun ingrediente disponibile</span> — verifica la confezione fisica.',
+          'Verifica la confezione fisica.',
         lactose: null,
       },
     },
   },
   chapters: {
     ch1: {
-      eyebrow: '01 • Analisi Intelligente',
+      eyebrow: '01 - Analisi Intelligente',
       title: 'Capisce gli ingredienti reali, non semplici parole chiave.',
       bodyHtml:
-        'Prima di cercare i rischi, GlutiEnd protegge i composti sicuri come l’<em>amido di frumento deglutinato</em>, il <em>grano saraceno</em> e il <em>malto di riso</em>—individuando con precisione i cereali nascosti in oltre 15 lingue, comprese parole composte come il tedesco <em>Weizenmehl</em>.',
+        'GlutiEnd protegge i composti sicuri come l’<em>amido di frumento deglutinato</em> e individua con precisione gli ingredienti pericolosi in oltre 15 lingue, comprese le parole composte come il tedesco <em>Weizenmehl</em>.',
       cardTitle: 'Parser Etichette Multilingua',
-      cardSub: 'Derivati sicuri protetti • Rischi reali isolati',
-      badge: 'Ispezionato',
+      cardSub: 'Derivati sicuri protetti e rischi reali isolati',
       tokens: {
         water: 'Acqua',
         wheatStarch: 'amido di frumento deglutinato',
@@ -154,9 +153,9 @@ export const it: LandingCopy = {
       },
     },
     ch2: {
-      eyebrow: '02 • Priorità Celiachia',
-      title: 'Protezione rigorosa attiva fin dalla prima scansione.',
-      body: 'Gli scanner generici spesso trascurano le diciture sulle tracce. GlutiEnd nasce con il blocco rigoroso delle contaminazioni e gli avvisi sugli additivi ambigui già attivi, più il rilevamento opzionale del Lattosio.',
+      eyebrow: '02 - Priorità alla Sicurezza',
+      title: 'Analisi accurate fin dalla prima scansione.',
+      body: 'Non perderti additivi dubbi o diciture sulle tracce. GlutiEnd nasce con l\'Avviso Additivi e il Filtro Rigido Contaminazioni già attivi. Per proteggersi dal Lattosio basta un tap.',
       cardEyebrow: 'Regole di Analisi',
       rows: [
         {
@@ -164,46 +163,46 @@ export const it: LandingCopy = {
           desc: 'Segnala amidi modificati o aromi senza origine specificata.',
         },
         {
-          title: 'Filtro Contaminazioni Rigoroso',
-          desc: 'Classifica come Vietato «può contenere tracce di glutine».',
+          title: 'Filtro Rigido Contaminazioni',
+          desc: 'Classifica come Vietati i prodotti che possono contenere tracce di glutine.',
         },
         {
           title: 'Intolleranza al Lattosio',
-          desc: 'Avvisa separatamente per lattosio, burro, latte in polvere e siero.',
+          desc: 'Avvisa quando sono presenti lattosio, burro, latte in polvere e siero.',
         },
       ],
     },
     ch3: {
-      eyebrow: '03 • Contributi Guidati',
-      title: 'Manca dal catalogo? Aggiungilo in tre passaggi.',
-      body: 'Se un prodotto non è ancora su Open Food Facts, scatta due foto direttamente in GlutiEnd—fronte della confezione e lista ingredienti—conferma i dettagli e ottieni un verdetto immediato senza esporre dati personali. E se gli utenti segnalano un problema, il prodotto passa automaticamente a Incerto.',
+      eyebrow: '03 - Anche Tu Puoi Aiutare',
+      title: 'Quando i dati di un prodotto mancano o sono imprecisi.',
+      body: 'Se un prodotto non è ancora presente ti basterà fotografare il fronte della confezione, la lista degli ingredienti e confermare alcuni dettagli, senza esporre dati personali. E se noti un errore nell\'analisi, potrai segnalarlo per avvisare la comunità.',
       cardTitle: 'Aggiungi Prodotto Mancante',
       cardSub: 'Pubblicato in forma anonima su Open Food Facts',
       badgeInitial: 'Sconosciuto',
       badgeDone: 'Analizzato',
       steps: [
         'Scatta una foto chiara del fronte confezione',
-        'Fotografa l’intera lista ingredienti e tracce',
-        'Conferma i dettagli e avvia il controllo immediato',
+        'Fotografa l’intera lista degli ingredienti',
+        'Conferma i dettagli e avvia l\'analisi',
       ],
     },
   },
   offline: {
-    eyebrow: 'Pronto Offline',
-    title: 'Funziona in ogni corsia—anche senza segnale.',
+    eyebrow: 'Analisi Offline',
+    title: 'Funziona in ogni corsia, anche senza segnale.',
     subtitle:
-      'Scarica il catalogo regionale adatto allo spazio del tuo telefono. Completamente gratis, con le stesse identiche regole di sicurezza anche offline.',
+      'Scarica il catalogo più adatto allo spazio che hai sul telefono e analizza i prodotti usando le stesse regole di sicurezza anche offline.',
     cards: [
       {
-        title: 'Gluten-Free',
+        title: 'Solo Celiachia',
         start: 1,
         end: 5,
-        desc: 'Tutti i prodotti certificati e taggati senza glutine nel mondo in un pacchetto leggerissimo.',
+        desc: 'Tutti i prodotti certificati e taggati senza glutine nel mondo, in un pacchetto leggerissimo.',
         widthPct: 4,
         tier: 'Leggero',
       },
       {
-        title: 'EuroCore',
+        title: 'Europa Core',
         start: 260,
         end: 270,
         desc: 'Catalogo globale senza glutine più i prodotti di uso quotidiano in IT, FR, DE, ES e UK.',
@@ -211,7 +210,7 @@ export const it: LandingCopy = {
         tier: 'Bilanciato',
       },
       {
-        title: 'AmericaCore',
+        title: 'Americhe Core',
         start: 55,
         end: 65,
         desc: 'Catalogo globale senza glutine più i prodotti di uso quotidiano in US, CA, MX, AR e BR.',
@@ -219,54 +218,54 @@ export const it: LandingCopy = {
         tier: 'Bilanciato',
       },
       {
-        title: 'GlobalTop',
+        title: 'Mondiale Top',
         start: 470,
         end: 480,
-        desc: 'Catalogo globale senza glutine più gli 800.000 articoli più scansionati al mondo.',
+        desc: 'Catalogo globale senza glutine più gli articoli più venduti al mondo, per chi vuole una copertura completa.',
         widthPct: 100,
         tier: 'Completo',
       },
     ],
-    note: 'Include il blocco download solo sotto Wi-Fi e un promemoria automatico di aggiornamento ogni 30 giorni.',
+    note: 'Puoi rimuovere i pacchetti offline in qualsiasi momento con un solo tap.',
   },
   privacy: {
     eyebrow: 'Privacy by Design',
     title: 'Le tue esigenze alimentari appartengono solo a te.',
-    subtitle: 'Progettata attorno alla sensibilità dell’Art. 9 GDPR—senza alcuna profilazione commerciale.',
+    subtitle: 'I dati sulla tua salute non sono merce di scambio. Nessuna profilazione commerciale.',
     cols: [
       {
         title: 'Nessun account richiesto',
-        desc: 'Scansiona prodotti e conserva preferenze e cronologia solo sul tuo dispositivo: nulla lascia il telefono senza la tua scelta di sincronizzazione cloud.',
+        desc: 'Puoi scansionare prodotti anonimamente e conservare tutte le informazioni solo sul tuo dispositivo. Per sincronizzare tutto con il cloud ti basterà creare un account.',
       },
       {
-        title: 'Server UE e segnalazioni anonime',
-        desc: 'La sincronizzazione opzionale Google o Facebook risiede a Francoforte, mentre le segnalazioni della community e gli invii a Open Food Facts nascondono la tua identità.',
+        title: 'Dati sensibili protetti',
+        desc: 'Tutti i dati cloud risiedono in UE e puoi eliminarli in qualsiasi momento. Le segnalazioni e i prodotti che aggiungi restano sempre scollegati dalla tua identità.',
       },
       {
         title: 'Zero tracker o pubblicità',
-        desc: 'Niente Google Analytics, niente Crashlytics, nessuna rete pubblicitaria e nessun cookie di profilazione—con eliminazione account istantanea in un tocco.',
+        desc: 'Nessuno strumento di tracciamento nascosto, nessuna pubblicità. GlutiEnd è stato creato per aiutare la comunità celiaca in tutto il mondo, senza scopi commerciali.',
       },
     ],
   },
   faq: {
-    eyebrow: 'Domande',
+    eyebrow: 'Domande e Risposte',
     title: 'Tutto chiaro prima di scansionare.',
     items: [
       {
-        q: 'Come gestisce GlutiEnd avena, amido di frumento e malto d’orzo?',
-        a: 'Amido di frumento deglutinato, grano saraceno e malto di riso sono protetti dai falsi allarmi. L’estratto di malto d’orzo è accettato solo su prodotti certificati senza glutine; l’avena non certificata o il malto generico attivano un avviso Incerto.',
+        q: 'Perché dovrei usare proprio GlutiEnd?',
+        a: 'Ci sono già tanti servizi che fanno la stessa cosa, ma per scansionare spesso devi fare i conti con limiti, abbonamenti e pubblicità. GlutiEnd nasce da un bisogno personale e dalla voglia di tornare a fare la spesa con più leggerezza. Niente guadagni, niente clienti, solo persone.',
       },
       {
-        q: 'Cosa succede se un prodotto non è ancora su Open Food Facts?',
-        a: 'Gli articoli senza ingredienti restano Sconosciuti—mai dati per Sicuri. Gli utenti connessi possono scattare due foto (fronte e ingredienti) in 3 passaggi guidati per pubblicare il prodotto e analizzarlo subito.',
+        q: 'È davvero gratis o ci sono limiti?',
+        a: 'Nessun limite e nessun abbonamento nascosto. Tutte le funzioni, comprese scansioni illimitate, filtri d\'analisi e pacchetti offline, sono gratuite al 100% e senza pubblicità.',
       },
       {
-        q: 'La modalità offline esegue gli stessi controlli delle scansioni online?',
-        a: 'Sì. I cataloghi offline mantengono la separazione completa tra allergeni e tracce, così l’analizzatore restituisce verdetti identici anche senza connessione Internet.',
+        q: 'La modalità offline è sicura quanto le scansioni online?',
+        a: 'Sì. I pacchetti offline permettono di ottenere valutazioni glutine identiche a quelle fatte online, ma senza connessione Internet. L\'unico costo è un po’ di spazio per scaricare il catalogo più adatto alle tue esigenze.',
       },
       {
         q: 'Meglio usare la WebApp o l’APK Android?',
-        a: 'La WebApp si avvia istantaneamente in qualsiasi browser senza installazione. L’APK Android offre la scansione nativa tramite fotocamera e il supporto completo ai cataloghi offline locali.',
+        a: 'La WebApp si avvia istantaneamente in qualsiasi browser e dispositivo, senza installazione. È anche possibile aggiungerla alla schermata home per averla sempre a portata di mano. L’APK Android offre tuttavia qualche funzione in più, come il controllo della torcia e la protezione Solo Wi-Fi per gli aggiornamenti automatici.',
       },
     ],
   },
@@ -275,18 +274,18 @@ export const it: LandingCopy = {
     ariaCircleE: 'Dietro il progetto',
     frontEyebrow: 'Dietro il Progetto',
     frontQuote:
-      '“Sono Emanuele, studente di Informatica a Napoli. Ho creato GlutiEnd perché la sicurezza alimentare non dovrebbe costringere a decifrare minuscole etichette straniere—né a pagare un abbonamento per fare la spesa senza ansia.”',
-    frontSub: 'Emanuele Ciotola • Università degli Studi di Napoli Federico II',
-    secretEyebrow: 'Per Giu',
+      '“Sono Emanuele, uno studente di Informatica all\'Università degli Studi di Napoli Federico II. Ho creato GlutiEnd per una reale necessità personale: percorrere le corsie del supermercato non dovrebbe causare ansia e richiedere ore o abbonamenti.”',
+    frontSub: 'Emanuele Ciotola - Ideatore di GlutiEnd',
+    secretEyebrow: 'Per Giulia',
     secretQuote:
-      '“Quando alla mia ragazza Giu è stata diagnosticata la celiachia, ogni volta che andavo a fare la spesa per lei avevo il terrore di sbagliare—così ho creato GlutiEnd affinché nessuno dei due dovesse più fare la spesa con la paura.”',
-    secretSub: 'Giu & Emanuele • Made in Napoli',
+      '“Quando alla mia ragazza è stata diagnosticata la celiachia, ho iniziato ad avere paura di farla stare male per una svista o una disattenzione. GlutiEnd è nato per tornare a farci sentire liberi di fare la spesa senza ansia, sapendo di essere veramente al sicuro.”',
+    secretSub: 'GlutiEnd - Il nome non è mica un caso!',
   },
   download: {
-    eyebrow: 'App Android',
-    title: 'Porta GlutiEnd tra gli scaffali.',
+    eyebrow: 'Scarica l\'App Android',
+    title: 'Porta GlutiEnd con te.',
     subtitle:
-      'Scarica l’APK Android per un’esperienza nativa fulminea e cataloghi prodotti offline completi—100% gratis per sempre.',
+      'Scarica l\'APK Android per un\'esperienza nativa e ancora più comoda. Occupa poco spazio e ti fa risparmiare tanto tempo. Gratuita e senza pubblicità, anche offline.',
     cta: 'Scarica APK Android',
     legalHtml:
       'L’installazione manuale dell’APK Android (sideloading) avviene interamente a <strong>tuo rischio</strong>. Scaricando o utilizzando GlutiEnd, accetti i nostri <a href="/it/TerminiDiServizio.html" class="warning-link"><strong>Termini di Servizio</strong></a> e l’<a href="/it/InformativaSullaPrivacy.html" class="warning-link"><strong>Informativa sulla Privacy</strong></a>.',
