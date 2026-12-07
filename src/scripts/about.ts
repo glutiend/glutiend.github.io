@@ -12,8 +12,12 @@ export function initAbout(reduced: boolean): AboutController {
   let unlockScrollY = 0;
   let suppressWaveUntil = 0;
   let isWaving = false;
-  let waveTimer: ReturnType<typeof setTimeout> | undefined;
   let justClosedFromClick = false;
+
+  function stopWave(): void {
+    wavingIcon?.classList.remove('animate-hand-once');
+    isWaving = false;
+  }
 
   function closeAboutEasterEgg(): void {
     if (!aboutShell || !aboutShell.classList.contains('unlocked')) return;
@@ -34,11 +38,9 @@ export function initAbout(reduced: boolean): AboutController {
     }
     isWaving = true;
     wavingIcon.classList.add('animate-hand-once');
-    waveTimer = setTimeout(() => {
-      wavingIcon.classList.remove('animate-hand-once');
-      isWaving = false;
-    }, 1200);
   }
+
+  wavingIcon?.addEventListener('animationend', stopWave);
 
   if (aboutShell && circleE) {
     circleE.addEventListener('mouseenter', triggerWave);
@@ -50,7 +52,7 @@ export function initAbout(reduced: boolean): AboutController {
           aboutShell.classList.add('in');
           setTimeout(() => {
             if (!reduced) triggerWave();
-          }, 460);
+          }, 850);
           aboutSpawnObs.unobserve(entry.target);
         });
       },
@@ -60,9 +62,7 @@ export function initAbout(reduced: boolean): AboutController {
 
     circleE.addEventListener('click', () => {
       if (justClosedFromClick || aboutShell.classList.contains('unlocked')) return;
-      clearTimeout(waveTimer);
-      wavingIcon?.classList.remove('animate-hand-once');
-      isWaving = false;
+      stopWave();
 
       unlockScrollY = window.scrollY;
       aboutShell.classList.add('unlocked');
