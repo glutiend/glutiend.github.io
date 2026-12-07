@@ -4,7 +4,7 @@
   --surface-header: rgba(244, 247, 252, 0.9);
   --on-surface: #141923;
   --on-surface-variant: #465061;
-  --text-tertiary: #6E798B;
+  --text-tertiary: #525D6F;
   --primary: #1E5FA8;
   --primary-container: #D3E4FF;
   --on-primary-container: #072347;
@@ -17,7 +17,7 @@ html.dark {
   --surface-header: rgba(13, 15, 19, 0.9);
   --on-surface: #DCE1E8;
   --on-surface-variant: #9BA3B0;
-  --text-tertiary: #6E7685;
+  --text-tertiary: #8E97A6;
   --primary: #86B4EB;
   --primary-container: #1C2C42;
   --on-primary-container: #C7DCF7;
@@ -57,6 +57,10 @@ body {
   mask: var(--icon) no-repeat center / contain;
 }
 
+.legal-back-icon {
+  font-size: 1.25rem;
+}
+
 header {
   position: sticky;
   top: 0;
@@ -91,7 +95,7 @@ header a:hover {
   color: var(--primary);
 }
 
-header span.font-bold {
+.legal-brand {
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--on-surface);
@@ -137,7 +141,7 @@ p {
   line-height: 1.65;
 }
 
-p.text-sm {
+.legal-meta {
   font-size: 0.875rem;
   color: var(--text-tertiary);
   margin-bottom: 2rem;
