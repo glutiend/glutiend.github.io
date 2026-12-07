@@ -156,7 +156,6 @@ export const it: LandingCopy = {
       eyebrow: '02 - Priorità alla Sicurezza',
       title: 'Analisi accurate fin dalla prima scansione.',
       body: 'Non perderti additivi dubbi o diciture sulle tracce. GlutiEnd nasce con l\'Avviso Additivi e il Filtro Rigido Contaminazioni già attivi. Per proteggersi dal Lattosio basta un tap.',
-      cardEyebrow: 'Regole di Analisi',
       rows: [
         {
           title: 'Avviso Additivi',

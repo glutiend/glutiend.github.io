@@ -156,7 +156,6 @@ export const fr: LandingCopy = {
       eyebrow: '02 - Priorité à la Sécurité',
       title: 'Des analyses précises dès le premier scan.',
       body: 'Ne passez plus à côté d’additifs douteux ou de mentions sur les traces. GlutiEnd intègre dès le départ l’Alerte Additifs et le Filtre Strict Contaminations déjà activés. Pour vous protéger du lactose, un seul geste suffit.',
-      cardEyebrow: 'Règles d’Analyse',
       rows: [
         {
           title: 'Alerte Additifs',

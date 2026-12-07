@@ -156,7 +156,6 @@ export const de: LandingCopy = {
       eyebrow: '02 - Sicherheit an erster Stelle',
       title: 'Präzise Analysen ab dem ersten Scan.',
       body: 'Verpasse keine zweifelhaften Zusatzstoffe oder Spurenhinweise. GlutiEnd startet bereits mit aktivierter Zusatzstoff-Warnung und dem Strengen Kontaminationsfilter. Für den Schutz vor Laktose genügt ein Tipp.',
-      cardEyebrow: 'Analyseregeln',
       rows: [
         {
           title: 'Zusatzstoff-Warnung',

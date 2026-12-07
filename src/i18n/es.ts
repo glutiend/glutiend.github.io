@@ -156,7 +156,6 @@ export const es: LandingCopy = {
       eyebrow: '02 - Prioridad a la Seguridad',
       title: 'Análisis precisos desde tu primer escaneo.',
       body: 'No pases por alto aditivos dudosos ni avisos de trazas. GlutiEnd viene con el Aviso de Aditivos y el Filtro Estricto de Contaminación ya activados. Para protegerte de la lactosa basta un toque.',
-      cardEyebrow: 'Reglas de Análisis',
       rows: [
         {
           title: 'Aviso de Aditivos',

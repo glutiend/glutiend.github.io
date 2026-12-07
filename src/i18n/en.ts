@@ -156,7 +156,6 @@ export const en: LandingCopy = {
       eyebrow: '02 - Safety First',
       title: 'Accurate checks from your very first scan.',
       body: 'Never miss questionable additives or trace warnings. GlutiEnd ships with Additive Warnings and the Strict Contamination Filter already enabled. Lactose protection is just one tap away.',
-      cardEyebrow: 'Analysis Rules',
       rows: [
         {
           title: 'Additive Warning',

@@ -155,7 +155,6 @@ export interface LandingCopy {
       eyebrow: string;
       title: string;
       body: string;
-      cardEyebrow: string;
       rows: [
         { title: string; desc: string },
         { title: string; desc: string },
