@@ -2,15 +2,15 @@ import type { LandingCopy } from './schema';
 
 export const it: LandingCopy = {
   seo: {
-    title: 'GlutiEnd — Scanner Gratis per Alimenti Senza Glutine e Lattosio',
+    title: 'GlutiEnd - Scanner Gratis per Alimenti Senza Glutine e Lattosio',
     description:
       'Verifica la sicurezza dei prodotti in pochi secondi. Scansiona il codice a barre per rilevare glutine nascosto, tracce di contaminazione e lattosio. 100% gratis, anche offline, in oltre 15 lingue.',
     keywords:
       'scanner alimentare, app celiachia, senza glutine, intolleranza lattosio, open food facts, scanner ingredienti, scanner codice a barre, scanner offline celiachia',
-    ogTitle: 'GlutiEnd — Scanner Gratis per Alimenti Senza Glutine e Lattosio',
+    ogTitle: 'GlutiEnd - Scanner Gratis per Alimenti Senza Glutine e Lattosio',
     ogDescription:
       'Scansiona il codice a barre per scoprire subito glutine, tracce di contaminazione o lattosio. Creata per la tua salute. 100% Gratis, anche offline.',
-    twitterTitle: 'GlutiEnd — Mangiare Sicuro, Semplificato',
+    twitterTitle: 'GlutiEnd - Mangiare Sicuro, Semplificato',
     twitterDescription:
       'Verifica glutine, lattosio e additivi in oltre 15 lingue. Modalità offline, gratis e senza pubblicità.',
     jsonLdDescription:
@@ -176,7 +176,6 @@ export const it: LandingCopy = {
       title: 'Quando i dati di un prodotto mancano o sono imprecisi.',
       body: 'Se un prodotto non è ancora presente ti basterà fotografare il fronte della confezione, la lista degli ingredienti e confermare alcuni dettagli, senza esporre dati personali. E se noti un errore nell\'analisi, potrai segnalarlo per avvisare la comunità.',
       cardTitle: 'Aggiungi Prodotto Mancante',
-      cardSub: 'Pubblicato in forma anonima su Open Food Facts',
       badgeInitial: 'Sconosciuto',
       badgeDone: 'Analizzato',
       steps: [
@@ -238,7 +237,7 @@ export const it: LandingCopy = {
       },
       {
         title: 'Dati sensibili protetti',
-        desc: 'Tutti i dati cloud risiedono in UE e puoi eliminarli in qualsiasi momento. Le segnalazioni e i prodotti che aggiungi restano sempre scollegati dalla tua identità.',
+        desc: 'Tutti i dati cloud risiedono in Europa (UE) e puoi eliminarli in qualsiasi momento. Le segnalazioni e i prodotti che aggiungi restano sempre scollegati dalla tua identità.',
       },
       {
         title: 'Zero tracker o pubblicità',
@@ -292,7 +291,8 @@ export const it: LandingCopy = {
   footer: {
     terms: 'Termini di Servizio',
     privacy: 'Informativa sulla Privacy',
-    openFoodFacts: 'Open Food Facts',
+    attributionHtml:
+      'Dati sui prodotti da <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer" class="warning-link">Open Food Facts</a>, resi disponibili sotto la licenza <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" class="warning-link">Open Database License (ODbL)</a>.',
     copyright: '© 2026 Emanuele Ciotola. Tutti i diritti riservati. Made in Napoli.',
   },
 };

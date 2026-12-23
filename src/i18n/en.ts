@@ -2,15 +2,15 @@ import type { LandingCopy } from './schema';
 
 export const en: LandingCopy = {
   seo: {
-    title: 'GlutiEnd — Free Gluten & Lactose Food Scanner',
+    title: 'GlutiEnd - Free Gluten & Lactose Food Scanner',
     description:
       'Check food safety in seconds. Scan any barcode to detect hidden gluten, cross-contamination traces, and lactose. 100% free, works offline, and supports 15+ languages.',
     keywords:
       'gluten free food scanner, celiac barcode app, ingredient checker, lactose intolerance app, open food facts, offline celiac scanner, hidden gluten detector, free barcode scanner',
-    ogTitle: 'GlutiEnd — Free Gluten & Lactose Food Scanner',
+    ogTitle: 'GlutiEnd - Free Gluten & Lactose Food Scanner',
     ogDescription:
       'Scan barcodes to instantly check for gluten, cross-contamination traces, or lactose. Built for your health. 100% free, even offline.',
-    twitterTitle: 'GlutiEnd — Safe Eating, Simplified',
+    twitterTitle: 'GlutiEnd - Safe Eating, Simplified',
     twitterDescription:
       'Check for gluten, lactose, and additives in 15+ languages. Offline mode, completely free, and zero ads.',
     jsonLdDescription:
@@ -176,7 +176,6 @@ export const en: LandingCopy = {
       title: 'When product info is missing or inaccurate.',
       body: 'If a product isn’t listed yet, just snap a photo of the front of the package, capture the ingredient list, and confirm a few details without exposing personal data. Spot an error in the analysis? Flag it to alert the community.',
       cardTitle: 'Add Missing Product',
-      cardSub: 'Published anonymously to Open Food Facts',
       badgeInitial: 'Unknown',
       badgeDone: 'Analyzed',
       steps: [
@@ -238,7 +237,7 @@ export const en: LandingCopy = {
       },
       {
         title: 'Protected sensitive data',
-        desc: 'All cloud data resides within the EU and can be deleted at any time. The reports and products you submit always remain unlinked from your identity.',
+        desc: 'All cloud data resides in Europe (EU) and can be deleted at any time. The reports and products you submit always remain unlinked from your identity.',
       },
       {
         title: 'Zero trackers or ads',
@@ -292,7 +291,8 @@ export const en: LandingCopy = {
   footer: {
     terms: 'Terms of Service',
     privacy: 'Privacy Policy',
-    openFoodFacts: 'Open Food Facts',
+    attributionHtml:
+      'Product data from <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer" class="warning-link">Open Food Facts</a>, made available under the <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" class="warning-link">Open Database License (ODbL)</a>.',
     copyright: '© 2026 Emanuele Ciotola. All rights reserved. Made in Naples.',
   },
 };

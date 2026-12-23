@@ -2,15 +2,15 @@ import type { LandingCopy } from './schema';
 
 export const fr: LandingCopy = {
   seo: {
-    title: 'GlutiEnd — Scanner Alimentaire Gratuit Sans Gluten et Sans Lactose',
+    title: 'GlutiEnd - Scanner Alimentaire Gratuit Sans Gluten et Sans Lactose',
     description:
       'Vérifiez la sécurité des produits en quelques secondes. Scannez le code-barres pour détecter le gluten caché, les traces de contamination et le lactose. 100 % gratuit, même hors ligne, dans plus de 15 langues.',
     keywords:
       'scanner alimentaire, application maladie coeliaque, sans gluten, intolérance au lactose, open food facts, scanner ingrédients, scanner code-barres, scanner hors ligne sans gluten',
-    ogTitle: 'GlutiEnd — Scanner Alimentaire Gratuit Sans Gluten et Sans Lactose',
+    ogTitle: 'GlutiEnd - Scanner Alimentaire Gratuit Sans Gluten et Sans Lactose',
     ogDescription:
       'Scannez le code-barres pour repérer immédiatement le gluten, les traces de contamination ou le lactose. Conçu pour votre santé. 100 % gratuit, même hors ligne.',
-    twitterTitle: 'GlutiEnd — Manger Sûr, Simplement',
+    twitterTitle: 'GlutiEnd - Manger Sûr, Simplement',
     twitterDescription:
       'Vérifiez gluten, lactose et additifs dans plus de 15 langues. Mode hors ligne, gratuit et sans publicité.',
     jsonLdDescription:
@@ -176,7 +176,6 @@ export const fr: LandingCopy = {
       title: 'Lorsque les données d’un produit manquent ou sont inexactes.',
       body: 'Si un produit n’est pas encore référencé, il vous suffit de photographier l’avant de l’emballage, la liste des ingrédients et de confirmer quelques détails, sans exposer aucune donnée personnelle. Et si vous repérez une erreur dans l’analyse, vous pouvez la signaler pour prévenir la communauté.',
       cardTitle: 'Ajouter un Produit Manquant',
-      cardSub: 'Publié de façon anonyme sur Open Food Facts',
       badgeInitial: 'Inconnu',
       badgeDone: 'Analysé',
       steps: [
@@ -238,7 +237,7 @@ export const fr: LandingCopy = {
       },
       {
         title: 'Données sensibles protégées',
-        desc: 'Toutes les données cloud sont hébergées dans l’UE et vous pouvez les supprimer à tout moment. Vos signalements et les produits ajoutés restent toujours dissociés de votre identité.',
+        desc: 'Toutes les données cloud sont hébergées en Europe (UE) et vous pouvez les supprimer à tout moment. Vos signalements et les produits ajoutés restent toujours dissociés de votre identité.',
       },
       {
         title: 'Zéro traceur, zéro publicité',
@@ -292,7 +291,8 @@ export const fr: LandingCopy = {
   footer: {
     terms: 'Conditions d’Utilisation',
     privacy: 'Politique de Confidentialité',
-    openFoodFacts: 'Open Food Facts',
+    attributionHtml:
+      'Données produits provenant d’<a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer" class="warning-link">Open Food Facts</a>, mises à disposition sous licence <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" class="warning-link">Open Database License (ODbL)</a>.',
     copyright: '© 2026 Emanuele Ciotola. Tous droits réservés. Made in Naples.',
   },
 };

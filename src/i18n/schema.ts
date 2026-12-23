@@ -166,7 +166,6 @@ export interface LandingCopy {
       title: string;
       body: string;
       cardTitle: string;
-      cardSub: string;
       badgeInitial: string;
       badgeDone: string;
       steps: [string, string, string];
@@ -219,7 +218,7 @@ export interface LandingCopy {
   footer: {
     terms: string;
     privacy: string;
-    openFoodFacts: string;
+    attributionHtml: string;
     copyright: string;
   };
 }

@@ -18,8 +18,8 @@ const meta = LOCALES[locale];
       <div class="footer-links">
         <a href={meta.termsUrl}>{copy.footer.terms}</a>
         <a href={meta.privacyUrl}>{copy.footer.privacy}</a>
-        <a href="https://world.openfoodfacts.org/" target="_blank" rel="noopener noreferrer">{copy.footer.openFoodFacts}</a>
       </div>
+      <p class="footer-attribution" set:html={copy.footer.attributionHtml}></p>
       <p>{copy.footer.copyright}</p>
     </div>
   </div>

@@ -2,15 +2,15 @@ import type { LandingCopy } from './schema';
 
 export const es: LandingCopy = {
   seo: {
-    title: 'GlutiEnd — Escáner Gratis de Alimentos Sin Gluten y Lactosa',
+    title: 'GlutiEnd - Escáner Gratis de Alimentos Sin Gluten y Lactosa',
     description:
       'Comprueba si un producto es seguro en segundos. Escanea el código de barras para detectar gluten oculto, trazas de contaminación y lactosa. 100% gratis, incluso sin conexión, en más de 15 idiomas.',
     keywords:
       'escáner de alimentos, app celíacos, sin gluten, intolerancia a la lactosa, open food facts, escáner de ingredientes, escáner código de barras, escáner sin conexión celiaquía',
-    ogTitle: 'GlutiEnd — Escáner Gratis de Alimentos Sin Gluten y Lactosa',
+    ogTitle: 'GlutiEnd - Escáner Gratis de Alimentos Sin Gluten y Lactosa',
     ogDescription:
       'Escanea el código de barras para detectar al instante gluten, trazas de contaminación o lactosa. Creada para tu salud. 100% gratis, incluso sin conexión.',
-    twitterTitle: 'GlutiEnd — Comer Seguro, Simplificado',
+    twitterTitle: 'GlutiEnd - Comer Seguro, Simplificado',
     twitterDescription:
       'Verifica gluten, lactosa y aditivos en más de 15 idiomas. Modo sin conexión, gratis y sin publicidad.',
     jsonLdDescription:
@@ -176,7 +176,6 @@ export const es: LandingCopy = {
       title: 'Cuando faltan datos de un producto o son imprecisos.',
       body: 'Si un producto aún no está registrado, solo tendrás que fotografiar el frontal del envase, la lista de ingredientes y confirmar algunos detalles, sin exponer datos personales. Y si ves un error en el análisis, podrás reportarlo para avisar a la comunidad.',
       cardTitle: 'Añadir Producto Faltante',
-      cardSub: 'Publicado de forma anónima en Open Food Facts',
       badgeInitial: 'Desconocido',
       badgeDone: 'Analizado',
       steps: [
@@ -238,7 +237,7 @@ export const es: LandingCopy = {
       },
       {
         title: 'Datos sensibles protegidos',
-        desc: 'Todos los datos en la nube residen en la UE y puedes eliminarlos en cualquier momento. Los reportes y productos que añades permanecen siempre desvinculados de tu identidad.',
+        desc: 'Todos los datos en la nube residen en Europa (UE) y puedes eliminarlos en cualquier momento. Los reportes y productos que añades permanecen siempre desvinculados de tu identidad.',
       },
       {
         title: 'Cero rastreadores ni publicidad',
@@ -292,7 +291,8 @@ export const es: LandingCopy = {
   footer: {
     terms: 'Términos y Condiciones',
     privacy: 'Política de Privacidad',
-    openFoodFacts: 'Open Food Facts',
+    attributionHtml:
+      'Datos de productos de <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener noreferrer" class="warning-link">Open Food Facts</a>, disponibles bajo la <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener noreferrer" class="warning-link">Open Database License (ODbL)</a>.',
     copyright: '© 2026 Emanuele Ciotola. Todos los derechos reservados. Hecho en Nápoles.',
   },
 };

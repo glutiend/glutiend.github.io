@@ -1111,6 +1111,9 @@ html.js #about-shell.in .z-front .letter-sub { opacity: 1; transform: translateY
 .footer-inner { padding-top: 38px; }
 .footer-brand { font-weight: 700; color: var(--on-surface); font-size: 0.95rem; }
 .footer-links { display: flex; justify-content: center; gap: 26px; flex-wrap: wrap; margin: 12px 0; text-decoration: underline; font-weight: bold; color: var(--text-tertiary); }
+.footer-attribution { margin: 10px 0 6px; font-size: 0.75rem; color: var(--text-tertiary); opacity: 0.82; }
+.footer-attribution a { color: inherit; }
+.footer-attribution a:hover { color: var(--primary); }
 .warning-link { text-decoration: underline; }
 .footer-links a:hover, .warning-link:hover { color: var(--primary); text-decoration: underline; }
 
