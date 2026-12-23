@@ -5,689 +5,573 @@ description: "Terms and Conditions of Use for the GlutiEnd application."
 slug: "TermsOfService"
 ---
 
-# TERMS AND CONDITIONS OF USE (ToS)
-
-## GlutiEnd
+# Terms and Conditions of Use (ToS) of GlutiEnd
 
 <p class="legal-meta">
-<strong>Version:</strong> 1.0<br />
-<strong>Effective Date:</strong> October 9, 2026<br />
-<strong>Last Updated:</strong> October 9, 2026
+<strong>Version:</strong> 2.0<br />
+<strong>Effective Date:</strong> December 23, 2026<br />
+<strong>Last Updated:</strong> December 23, 2026
 </p>
 
 ---
 
-This document governs the access to and use of the **GlutiEnd** application (hereinafter, the "App").
+This document governs access to and use of the **GlutiEnd** application (hereinafter, the “App”).
 
-Before using the App, the User is required to carefully read these **Terms and Conditions of Use** (hereinafter, the "Terms").
+Before using the App, the User is required to carefully read these **Terms and Conditions of Use** (hereinafter, the “Terms”).
 
-Accessing, registering, installing, or any use of the App constitutes electronic acceptance of these Terms and establishes a binding agreement between the User and the Developer, to the maximum extent permitted by applicable law.
+Accessing, registering for, installing, or otherwise using the App constitutes electronic acceptance of these Terms and forms a binding agreement between the User and the Developer, to the extent permitted by applicable law.
 
-If the User does not intend to fully agree to these Terms, they must strictly refrain from using the App.
+If the User does not intend to accept these Terms in full, they must refrain from using the App.
 
 ---
 
 ## 1. Identity of the Developer and Nature of the Project
 
-The **GlutiEnd** App is developed and operated by:
+The **GlutiEnd** App is developed and managed by:
 
 **Emanuele Ciotola**
 
-Contact for support, requests, or communications:
-
-**[supporto-gscanner@googlegroups.com](mailto:supporto-gscanner@googlegroups.com)**
+Contact for support, inquiries, or communications:
+**[supporto-glutiend@googlegroups.com](mailto:supporto-glutiend@googlegroups.com)**
 
 GlutiEnd is a software project that is:
 
-- **free of charge**;
+* **free of charge**;
+* **amateur / hobbyist**;
+* **non-commercial**;
+* developed as a personal project by a computer science student.
 
-- **amateur-built**;
+The App is created for informational, technical, and experimental purposes and does not constitute a professional, commercial, medical, healthcare, or nutritional service.
 
-- **non-commercial**;
-
-- developed as a personal project by a computer science student.
-
-The App is provided for informational, technical, and experimental purposes and does not constitute a professional, commercial, medical, healthcare, or nutritional service.
-
-The Developer does not act as a food manufacturer, certifying body, nutritional consultant, doctor, or healthcare professional.
+The Developer does not operate as a food manufacturer, certification body, nutritional consultant, physician, or healthcare professional.
 
 ---
 
 ## 2. Age Requirements
 
-The use of the App is strictly limited to users who are at least **14 (fourteen) years of age**.
+Use of the App is permitted exclusively to users who are at least **14 (fourteen) years of age**.
 
 By using the App, the User represents and warrants that they meet this age requirement.
 
-The Developer assumes no responsibility for the use of the App by individuals who do not meet this requirement.
+The Developer assumes no responsibility for use of the App by individuals who do not meet this requirement.
 
-If the Developer becomes aware of the presence of data belonging to a minor under 14 years of age, such data will be deleted to the extent technically possible and in compliance with any applicable legal obligations.
+Should the Developer become aware of the presence of data belonging to a child under 14 years of age, the Developer will delete it to the extent technically possible and in compliance with any applicable legal obligations.
 
 ---
 
-## 3. Acceptance of Terms and Electronic Consent
+## 3. Acceptance of Terms and Electronic Acceptance
 
-Any use of the App, in any of its forms, including:
+Use of the App in any form, including:
 
-- the Web App;
-
-- the Android application distributed via an **.apk** file;
-
-- any future versions made available by the Developer;
+* the Web App;
+* the Android application distributed via **.apk** file;
+* any future versions made available by the Developer;
 
 constitutes full acceptance of these Terms.
 
-Accessing, registering via available authentication systems, or simply utilizing the App's features constitutes a form of **binding electronic acceptance** of these Terms under applicable law.
+Access, registration via available authentication systems, any explicit in-app confirmation (including pursuant to § 17), or simple use of the App's features constitutes a form of **binding electronic acceptance** of these Terms under applicable law.
 
-The User acknowledges that such electronic acceptance produces legal effects equivalent to the acceptance of contractual conditions through traditional means, to the extent permitted by law.
+The User acknowledges that such electronic acceptance produces legal effects equivalent to accepting contractual conditions by traditional means, within the limits provided by law.
 
-Failure to comply with even a single provision of these Terms may result in the suspension, limitation, or termination of access to the App's services.
+Failure to comply with even a single provision of these Terms may result in suspension, restriction, or termination of access to the App's services.
 
 ---
 
-## 4. Nature of Service, Informational Purposes, and Medical Disclaimer
+## 4. Nature of the Service, Informational Purposes, and Medical Disclaimer
 
-### 4.1 No medical purposes
+### 4.1 Absence of Medical Purposes
 
 **GlutiEnd is not a medical device, does not constitute a diagnostic tool, and does not provide medical, nutritional, or healthcare advice.**
 
-The App does not perform diagnoses, does not certify food safety, and does not replace the advice of doctors, nutritionists, or other qualified professionals.
+The App does not perform diagnoses, does not certify the safety of food products, and does not replace the advice of physicians, nutritionists, or other qualified professionals.
 
-The information displayed by the App is solely of an:
+The information displayed by the App is strictly:
 
-- informational;
+* informational;
+* indicative;
+* experimental.
 
-- guidance-oriented;
+Scan outcomes, including but not limited to the indicators:
 
-- experimental nature.
+* **Green Light (Safe)**;
+* **Yellow Light (Caution / Uncertain)**;
+* **Red Light (Forbidden)**;
 
-The scan results, including but not limited to the indicators:
+are generated through automated algorithms based on data available from internal and/or third-party sources.
 
-- **Green Light (Safe)**;
+This expressly applies also to product data **uploaded by users via the Open Food Facts contribution feature under § 7.6**, including data pre-filled via **on-device OCR**, which may contain optical reading errors, typos, or omissions. The Developer does not pre-verify or certify the accuracy of contributions submitted to Open Food Facts.
 
-- **Yellow Light (Uncertain)**;
+Such results must not be interpreted as:
 
-- **Red Light (Forbidden)**;
+* food certifications;
+* medical assessments;
+* absolute guarantees of safety;
+* personalized professional guidance.
 
-are generated by automated algorithms based on data available from internal and/or third-party sources.
+### 4.2 Absence of Professional Relationship
 
-These results must not be interpreted as:
+Use of the App does not create any relationship of a:
 
-- food certifications;
+* medical;
+* healthcare;
+* nutritional;
+* advisory;
+* professional
 
-- medical evaluations;
+nature between the User and the Developer.
 
-- absolute guarantees of safety;
+Information provided by the App does not constitute professional advice and must not be used as the sole basis for decisions relating to health or diet.
 
-- personalized professional guidance.
+### 4.3 User's Duty to Verify
 
----
+The User acknowledges and agrees that:
 
-### 4.2 No professional relationship
+* they are solely responsible for their dietary decisions;
+* they must read the physical product label in full prior to consumption;
+* they must personally verify ingredients, allergens, warnings, nutritional values, and all other information printed on the original packaging;
+* whenever using the feature to contribute new products to Open Food Facts (§ 7.6), including pre-filling via **on-device OCR**, they must manually verify and correct all fields against the physical label prior to confirming submission, as such data may also contain optical reading errors, typos, or omissions.
 
-The use of the App does not create any:
+The App and its automated tools (including on-device OCR) do not in any way replace the manufacturer's official label.
 
-- medical;
+### 4.4 Dietary Preferences and Personal Data Processing
 
-- healthcare;
+The User acknowledges that certain settings of the Application relating to personal dietary needs may involve information potentially attributable to special categories of personal data pursuant to Art. 9 GDPR.
 
-- nutritional;
+Activation and use of features relating to such preferences take place exclusively as indicated in the Application's Privacy Policy.
 
-- consulting;
+By using such features, the User declares that they have read the relevant privacy notice and provided, where required, the consent required by applicable law.
 
-- professional relationship;
-
-between the User and the Developer.
-
-The information provided by the App does not constitute professional advice and must not be used as the sole basis for decisions regarding health or diet.
-
----
-
-### 4.3 User's obligation to verify
-
-The User acknowledges and agrees that they:
-
-- are solely responsible for their own dietary decisions;
-
-- must thoroughly read the physical label of the product before consumption;
-
-- must personally verify ingredients, allergens, warnings, nutritional values, and any other information present on the original packaging.
-
-The App does not in any way replace the manufacturer's official label.
-
----
-
-### 4.4 Dietary preferences and personal data processing
-
-The User acknowledges that certain Application settings related to personal dietary requirements may involve information potentially classified as special categories of personal data under Art. 9 of the GDPR.
-
-The activation and use of features related to such preferences occur strictly in accordance with what is stated in the Application's Privacy Policy.
-
-By using these features, the User declares to have read the corresponding privacy notice and to have provided, where required, the consent mandated by applicable law.
-
-The User may modify or disable these preferences at any time through the options available in the Application, without affecting the lawfulness of processing based on consent before its withdrawal.
-
----
+The User may modify or disable such preferences at any time via the options available in the Application, without affecting the lawfulness of processing carried out prior to withdrawal of consent.
 
 ### 4.5 Liability and Indemnification Clause
 
-To the maximum extent permitted by applicable law and without prejudice to the mandatory statutory rights of the User as a consumer, the User acknowledges that:
+To the maximum extent permitted by applicable law and without prejudice to the mandatory rights of the User as a consumer, the User acknowledges that:
 
-- the consumption of any food product is a personal choice;
-
-- the final decision regarding the purchase and consumption of a product lies solely with the User.
+* consumption of any food product is a personal choice;
+* the final decision regarding the purchase and consumption of a product rests solely with the User.
 
 The Developer shall not be held liable for:
 
-- allergic reactions;
+* allergic reactions;
+* intolerances;
+* adverse effects;
+* consequences arising from the consumption of products;
+* classification errors;
+* optical reading errors or pre-filling errors via on-device OCR;
+* incomplete data;
+* inaccurate or omitted information (including contributions uploaded by users to Open Food Facts);
+* algorithmic errors;
+* personal interpretations of the results provided by the App.
 
-- intolerances;
-
-- adverse effects;
-
-- consequences arising from the consumption of products;
-
-- classification errors;
-
-- incomplete data;
-
-- inaccurate information;
-
-- algorithmic errors;
-
-- personal interpretations of the results provided by the App.
-
-The User agrees to indemnify and hold the Developer harmless from any claims, disputes, or demands arising directly from the improper use of the App or from independent decisions made based on the displayed information, to the maximum extent permitted by applicable law and without prejudice to the mandatory statutory rights of the User as a consumer.
+The User agrees to indemnify and hold harmless the Developer from claims, disputes, or demands arising directly from improper use of the App, autonomous decisions made on the basis of displayed information, or inaccurate, unlawful photographs and data infringing third-party rights or privacy uploaded by the User via the product contribution feature (§ 7.6), to the maximum extent permitted by applicable law and without prejudice to the User's mandatory consumer rights.
 
 ---
 
 ## 5. Third-Party Data (Open Food Facts)
 
-The App uses data from the **Open Food Facts** collaborative database.
+The App uses data from the collaborative database **Open Food Facts**, accessible at **[https://world.openfoodfacts.org](https://world.openfoodfacts.org)**.
 
-This data is provided by users and contributors from the international community and is distributed under the **Open Database License (ODbL)**.
+Such data and content are provided by users and contributors from the international community and are distributed under Open Food Facts' three-tier licensing structure:
+
+1. **Database as a whole:** **Open Database License (ODbL) 1.0**;
+2. **Individual content and data:** **Database Contents License (DbCL) 1.0**;
+3. **Product images:** **Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)**.
+
+The downloadable offline SQLite database packages in the App (`gluten_free`, `euro_core`, `america_core`, `global_top`) also constitute **derived databases from Open Food Facts** and are therefore subject to the **Open Database License (ODbL) 1.0**, including the related attribution and *Share-Alike* obligations.
 
 The Developer:
 
-- does not create this data;
-
-- does not directly control its input;
-
-- does not guarantee its accuracy;
-
-- does not guarantee its completeness;
-
-- does not guarantee it is up-to-date;
-
-- does not guarantee the absence of errors or omissions.
+* does not create such data;
+* does not directly control its entry (including contributions submitted by Users to Open Food Facts via the feature under § 7.6);
+* does not guarantee its accuracy;
+* does not guarantee its completeness;
+* does not guarantee that it is up to date;
+* does not guarantee the absence of errors or omissions.
 
 The User acknowledges that any inaccuracies, omissions, or outdated data present in the Open Food Facts database cannot be attributed to the Developer.
 
-The User further acknowledges that **Open Food Facts operates as an independent collaborative database and that GlutiEnd merely utilizes such information without necessarily certifying or modifying its original content.**
+The User further acknowledges that **Open Food Facts operates as an independent collaborative database and that GlutiEnd merely uses such information and transmits contributions submitted by Users without necessarily certifying or modifying their original content.**
 
-In particular, GlutiEnd does not certify the regulatory compliance of food products, their safety, or the accuracy of the information present on the manufacturers' labels.
+In particular, GlutiEnd does not certify the regulatory compliance of food products, their safety, or the accuracy of information appearing on manufacturers' labels.
 
-Any data stored locally to enable offline operation may also be subject to delays in updates compared to the data available online.
+Any data stored locally to enable offline operation may also be subject to update delays compared to the data available online.
 
 ---
 
-## 6. Application Distribution, APK Installation, and External Services
+## 6. App Distribution, APK Installation, and External Services
 
 The App is made available:
 
-- as a Web App via GitHub Pages;
+* as a Web App via GitHub Pages;
+* as an Android application distributable via **.apk** file;
+* where made available by the Developer, as an iOS application.
 
-- as an Android application distributed via an **.apk** file.
-
-The manual installation of APK files from sources outside official app stores ("sideloading") is a voluntary choice of the User and is done at their own exclusive risk.
+Manual installation of APK files from sources outside official app stores ("sideloading") is a voluntary choice by the User and occurs under their sole responsibility.
 
 The Developer assumes no liability for:
 
-- installation errors;
+* installation errors;
+* hardware or software incompatibilities;
+* modifications made by the User;
+* improper device configurations;
+* issues arising from enabling installations from unknown sources;
+* damage resulting from the environment of the device used.
 
-- hardware or software incompatibilities;
+### 6.1 Infrastructure Services and External Providers
 
-- modifications made by the User;
+For the operation of the App, services provided by third parties may be used, including, by way of example:
 
-- incorrect device configurations;
+* **GitHub Pages**;
+* **GitHub Releases** (for distribution and download of offline database packages);
+* **Firebase**;
+* **Cloudflare Workers and Cloudflare KV** (used both as a technical proxy on Web for requests to Open Food Facts and GitHub Releases — CORS and `User-Agent` handling — and across all platforms, Mobile and Web, to securely manage new product contributions, token verification, pseudonymization, rate-limiting, and any anti-abuse blocks);
+* **Open Food Facts** ([https://world.openfoodfacts.org](https://world.openfoodfacts.org), as target platform and database for lookups and contributions);
+* hosting services;
+* database services;
+* cloud services;
+* external APIs.
 
-- issues arising from enabling installations from unknown sources;
+The Developer does not directly control such services and is not liable for:
 
-- damages arising from the environment of the device used.
-
----
-
-### 6.1 Infrastructural services and external providers
-
-For the operation of the App, services provided by third parties may be used, including, but not limited to:
-
-- GitHub Pages;
-
-- Firebase;
-
-- hosting services;
-
-- database services;
-
-- cloud services;
-
-- external APIs.
-
-The Developer does not directly control these services and is not responsible for:
-
-- malfunctions;
-
-- temporary outages;
-
-- technical modifications;
-
-- suspensions;
-
-- service terminations;
-
-- API changes;
-
-- loss of availability;
+* malfunctions;
+* temporary interruptions;
+* technical changes;
+* suspensions;
+* service terminations;
+* API changes;
+* loss of availability;
 
 attributable to the respective third-party providers.
 
-The User acknowledges that such services are subject to the terms, conditions, and policies of their respective providers.
+The User acknowledges that such services are subject to the terms, conditions, and policies of the respective providers.
 
 ---
 
-## 7. User Account, Social Login, and Community Reports
+## 7. User Account, Social Login, Community Reports, and Open Food Facts Contributions
 
-### 7.1 Account creation and management
+### 7.1 Account Creation and Management
 
-Certain features of the App may require User authentication through login systems provided by third parties ("Social Login"), including, but not limited to:
+Certain features of the App may require User authentication via sign-in systems provided by third parties ("Social Login"), including, by way of example:
 
-- Google;
+* Google;
+* Facebook;
+* any other authentication providers integrated in the future.
 
-- Facebook;
+Signing in through such systems implies that certain account identity information may be managed through the respective external providers, in accordance with their terms of service and privacy policies.
 
-- any other authentication providers potentially integrated in the future.
+The User acknowledges that they are solely responsible for the security of their Google, Facebook, or other provider account used for authentication.
 
-Logging in via these systems implies that certain information related to the account identity may be managed through the respective external providers, according to their terms of service and privacy policies.
+The Developer does not manage, know, or store passwords or login credentials for external accounts used by the User.
 
-The User acknowledges being solely responsible for the security of their Google, Facebook, or other provider account used for authentication.
+Any activity carried out through such accounts remains the responsibility of the relevant account holder, except as otherwise provided by applicable law.
 
-The Developer does not manage, know, or store the passwords or login credentials of the external accounts used by the User.
+The Developer is not liable for:
 
-Any activity performed through such accounts remains under the responsibility of the respective account holder, except as otherwise provided by applicable law.
+* unauthorized access resulting from compromise of the User's account;
+* loss of credentials with external providers;
+* security breaches of the User's device;
+* malfunctions, modifications, suspensions, or terminations of authentication services provided by Google, Facebook, or other third-party providers.
 
-The Developer is not responsible for:
+### 7.2 Account Deletion Request
 
-- unauthorized access resulting from the compromise of the User's account;
+The User may request deletion of their account and associated data through:
 
-- loss of credentials with external providers;
+* any tools available directly within the App;
+* the official support channels indicated in these Terms.
 
-- security breaches of the User's device;
+The Developer will handle the request within technically available limits and in compliance with any applicable legal obligations.
 
-- malfunctions, modifications, suspensions, or terminations of authentication services provided by Google, Facebook, or other third-party providers.
+Account deletion may result in permanent loss of features associated with it and any internal reports linked to the account. Without prejudice to the foregoing, as specified in § 7.6, data and photographs already published on Open Food Facts cannot be unilaterally removed by the Developer.
 
----
+### 7.3 User Reports (Firestore)
 
-### 7.2 Account deletion request
+Users (including in anonymous mode, to the extent permitted by the App; whereas contributions to Open Food Facts under § 7.6 remain reserved exclusively for authenticated users) may contribute to improving the service by submitting **internal community reports**, stored on **Firestore**, regarding products in GlutiEnd's database.
 
-The User may request the deletion of their account and associated data through:
+Internal reports on Firestore:
 
-- the tools potentially available directly within the App;
+* may consist exclusively of **text, descriptive information, data, and product notes** (they do not allow uploading photographs or images; photo uploads are permitted solely for the separate feature of adding new products to Open Food Facts governed by § 7.6);
+* include a **voting system** on reports;
+* are subject to **technical anti-spam checks** (client-side frequency/rate limits and Firestore security rules).
 
-- the official support channels indicated in these Terms.
+The User agrees to submit solely information and votes that are:
 
-The Developer will process the request to the extent technically possible and in compliance with any applicable legal obligations.
+* truthful;
+* relevant;
+* made in good faith.
 
-Account deletion may result in the permanent loss of the features associated with it and any contributions linked to the account.
+It is expressly prohibited to:
 
----
+* submit false reports;
+* enter deliberately inaccurate information;
+* submit misleading content;
+* engage in spam;
+* **manipulate the voting system** (multiple or coordinated votes, abuse of the rating system);
+* compromise database quality;
+* use offensive or unlawful language;
+* cause harm to the App or the community.
 
-### 7.3 User Reports
+### 7.4 License on User-Submitted Content (Internal Firestore Reports)
 
-Authenticated users can contribute to the improvement of the service by submitting reports regarding products in the GlutiEnd database.
+By submitting **solely the internal text-based reports on Firestore referred to in § 7.3** (and without prejudice to § 7.6 governing the addition of new products and photographs to Open Food Facts), the User grants the Developer a free, non-exclusive license, valid for the duration necessary to manage, maintain, and improve the Application and GlutiEnd's database, and usable within the limits permitted by law, over the textual and informational content provided.
 
-Reports may consist exclusively of:
-
-- texts;
-
-- descriptive information;
-
-- data;
-
-- product-related notes.
-
-The App does not allow the uploading of photographs or images via such reports, subject to future modifications communicated by the Developer.
-
-The User commits to submitting information that is solely:
-
-- truthful;
-
-- relevant;
-
-- made in good faith.
-
-It is expressly strictly prohibited to:
-
-- submit false reports;
-
-- input deliberately incorrect information;
-
-- submit misleading content;
-
-- engage in spamming activities;
-
-- compromise the quality of the database;
-
-- use offensive or unlawful language;
-
-- cause harm to the App or the community.
-
----
-
-### 7.4 License on User-submitted content
-
-By submitting reports via the App, the User grants the Developer a free, non-exclusive license, valid for the duration necessary for the management, maintenance, and improvement of the Application and the GlutiEnd database, and usable to the extent permitted by law, over the textual and informational content provided.
-
-This license is limited to the purposes stated above and cannot be used for other purposes.
+This license is limited to the purposes indicated above and may not be used for different purposes.
 
 For this purpose, the Developer may:
 
-- store such content;
-
-- analyze it;
-
-- modify it where necessary for technical purposes;
-
-- integrate it into the Application's database;
-
-- use it to improve the functioning of the service.
+* store such content;
+* analyze it;
+* modify it where necessary for technical purposes;
+* integrate it into the Application's database;
+* use it to improve service operation.
 
 This license does not entail:
 
-- a transfer of ownership of the content;
+* transfer of ownership of the content;
+* waiver of any rights belonging to the User;
+* authorization to use such content for purposes unrelated to managing and improving GlutiEnd.
 
-- a waiver of any rights potentially belonging to the User;
-
-- authorization to use such content for purposes unrelated to the management and improvement of GlutiEnd.
-
----
-
-### 7.5 Right to suspend and remove account
+### 7.5 Right of Suspension and Account Removal
 
 The Developer reserves the exclusive right to:
 
-- temporarily suspend an account;
+* temporarily suspend an account;
+* restrict specific features (including **selective suspension or banning from the product contribution feature under § 7.6 alone**);
+* delete an account;
+* remove reports or votes;
+* prevent further contributions;
 
-- limit certain features;
+whenever the Developer determines, at its reasonable discretion, that the User's conduct is:
 
-- delete an account;
+* contrary to these Terms;
+* fraudulent (including spam, vote manipulation, or violation of submission limits);
+* likely to spread false or dangerous allergen data or violating image rules (§ 7.6);
+* harmful to the community;
+* harmful to the technical operation of the App;
+* likely to compromise database quality.
 
-- remove reports;
+Such action may also be taken without prior notice where necessary to protect the security, integrity, or proper functioning of the service.
 
-- prevent further contributions;
+### 7.6 Adding and Contributing New Products on Open Food Facts
 
-if they believe, in their reasonable and discretionary judgment, that the User's behavior is:
+The App includes a feature separate from internal reports (§ 7.3) that allows users to contribute by adding new products (data and label photographs) directly to **Open Food Facts** ([https://world.openfoodfacts.org](https://world.openfoodfacts.org)).
 
-- in breach of these Terms;
-
-- fraudulent;
-
-- harmful to the community;
-
-- harmful to the technical functioning of the App;
-
-- likely to compromise the quality of the database.
-
-Such a decision may be taken even without prior notice in cases where it is necessary to protect the security, integrity, or proper functioning of the service.
+* **Restricted access:** the feature is reserved **exclusively for authenticated users** (Social Login). Anonymous users are blocked both client-side and server/proxy-side via verification of the **Firebase ID Token**.
+* **OCR operation and duty of manual verification:** on mobile versions (**Android/iOS**; disabled on **Web**), the App may run on-device optical character recognition (**on-device OCR**) to pre-fill ingredients and allergens. OCR is purely an assistive tool and is subject to reading or interpretation errors: the User agrees to **manually verify and correct** all fields against the physical label **before** confirming submission.
+* **User warranties regarding submitted photos and data:** the User represents and warrants under their sole responsibility that:
+  1. the photographs were taken personally by the User or the User holds full rights to use them, and they faithfully depict the actual product label;
+  2. the photographs **do not contain personal or third-party data** (e.g., faces, identifiable hands, receipts, payment cards, addresses, sensitive data) or unlawful, defamatory, offensive, or unrelated content;
+  3. textual data (ingredients, allergens, product name, etc.) is truthful and matches the packaging.
+* **License on Open Food Facts contributions and irrevocability:** notwithstanding § 7.4 (which remains applicable solely to text reports on Firestore), by confirming submission the User provides informed consent and grants a **free, perpetual, irrevocable, worldwide, and non-exclusive license** for publication on **Open Food Facts** ([https://world.openfoodfacts.org](https://world.openfoodfacts.org)) under its official licenses:
+  * **ODbL 1.0** (*Open Database License*) for the data in the database;
+  * **DbCL 1.0** (*Database Contents License*) for individual product content and data;
+  * **CC BY-SA 3.0** (*Creative Commons Attribution-ShareAlike 3.0*) for product photographs.
+  
+  Once published on Open Food Facts, **the data and photos become public, reusable by third parties (including for commercial purposes), and cannot be unilaterally removed by the Developer**.
+* **Technical operation and anti-abuse:** submission is performed via GlutiEnd's dedicated application account through the Cloudflare Workers proxy (`glutiend-off-proxy`) using a **pseudonymized User identifier** (no direct personal identifying data — PII — is transmitted to Open Food Facts), and is subject to:
+  * a **daily limit (rate limit)** of **10 submissions per day** per account;
+  * an **anti-overwrite block (`409`)**: submission is rejected if the product on Open Food Facts already has an ingredients list;
+  * **selective suspension or banning** from the contribution feature (at the Developer's reasonable discretion, pursuant to § 7.5) in case of abuse, spam, false or dangerous allergen data, or violation of image rules.
 
 ---
 
 ## 8. Intellectual Property of the Application
 
-All intellectual property rights related to GlutiEnd, including, but not limited to:
+All intellectual property rights relating to GlutiEnd, including, by way of example:
 
-- source code;
+* source code;
+* compiled code;
+* algorithms;
+* proprietary data structures;
+* graphical interface;
+* visual elements;
+* application logic;
+* software architecture;
+* App name;
 
-- compiled code;
+belong exclusively to **Emanuele Ciotola**, except for any components belonging to third parties under their respective licenses.
 
-- algorithms;
+**Exclusion Clause (*carve-out*):** the *"All Rights Reserved"* proprietary rights apply exclusively to the GlutiEnd software (code, UI, application logic, algorithms), **expressly excluding**:
 
-- data structures;
+* third-party open-source components, which remain subject to their respective licenses;
+* data, photographs, and SQLite packages derived from **Open Food Facts** (`gluten_free`, `euro_core`, `america_core`, `global_top`), which remain governed by the **ODbL 1.0 / DbCL 1.0 / CC BY-SA 3.0** licenses.
 
-- graphical interface;
+The fact that the App's source code is publicly viewable via GitHub is solely for the purposes of:
 
-- visual elements;
+* transparency;
+* technical verification;
+* studying how it works.
 
-- application logic;
+Publication of the code does not constitute:
 
-- software architecture;
-
-- the name of the App;
-
-belong exclusively to **Emanuele Ciotola**, except for any third-party components governed by their respective licenses.
-
-The fact that the App's source code is publicly viewable via GitHub is exclusively for the purposes of:
-
-- transparency;
-
-- technical verification;
-
-- studying its functioning.
-
-The publication of the code does not constitute:
-
-- the granting of an Open Source license;
-
-- authorization for free reuse;
-
-- a waiver of intellectual property rights;
-
-- a transfer of rights to third parties.
+* granting an Open Source license;
+* authorization for free reuse;
+* waiver of intellectual property rights;
+* transfer of rights to third parties.
 
 ---
 
-## 9. Code License and Usage Limitations
+## 9. Code License and Usage Restrictions
 
-The App's code is distributed under a **Source-Available** model with a proprietary **"All Rights Reserved"** license.
+The App's proprietary code is distributed under a **Source-Available** model with a proprietary **"All Rights Reserved"** license.
 
-The ability to view the source code does not grant the User any right to:
+**Exclusion Clause (*carve-out*):** the *"All Rights Reserved"* regime and all restrictions and prohibitions in this article apply **exclusively to the GlutiEnd software** (code, UI, application logic, algorithms), **expressly excluding**:
 
-- freely use the software;
+* third-party open-source components, which remain subject to their respective licenses;
+* data, photographs, and SQLite packages derived from **Open Food Facts**, which remain entirely governed by the **ODbL 1.0 / DbCL 1.0 / CC BY-SA 3.0** licenses.
 
-- modify it;
+With reference solely to the proprietary GlutiEnd software, the ability to view the source code does not grant the User any right to:
 
-- distribute it;
+* freely use the software;
+* modify it;
+* distribute it;
+* create derivative works;
+* commercialize it.
 
-- create derivative works;
+Unless prior written authorization is obtained from the Developer, it is prohibited to:
 
-- commercialize it.
+* copy the code in whole or in part;
+* clone the project;
+* reproduce the algorithm;
+* replicate the operating logic;
+* reproduce the UI;
+* create derivative versions;
+* distribute copies of the App;
+* use components of the code for other projects;
+* commercially exploit the software.
 
-Unless explicitly authorized in writing by the Developer, it is strictly prohibited to:
+It is also prohibited to perform:
 
-- copy the code in whole or in part;
+* reverse engineering;
+* decompilation;
+* disassembly;
+* code analysis aimed at reconstructing internal logic;
+* scraping of algorithms;
+* automated extraction of software components;
+* reconstruction of the internal functioning of the Application.
 
-- clone the project;
+Any unauthorized use may result in the exercise of remedies provided by applicable law, including claims for damages suffered.
 
-- reproduce the algorithm;
-
-- replicate the operating logic;
-
-- reproduce the UI;
-
-- create derivative versions;
-
-- distribute copies of the App;
-
-- use code components for other projects;
-
-- commercially exploit the software.
-
-It is furthermore prohibited to perform:
-
-- reverse engineering;
-
-- decompilation;
-
-- disassembly;
-
-- code analysis aimed at reconstructing internal logic;
-
-- scraping of the algorithms;
-
-- automated extraction of software components;
-
-- reconstruction of the Application's internal functioning.
-
-Any unauthorized use may result in the exercise of legal remedies provided by applicable law, including claims for compensation for damages incurred.
-
-These limitations apply to the maximum extent permitted by applicable law and are not intended to restrict any mandatory rights recognized by law, including those related to software interoperability where applicable.
+These restrictions apply to the maximum extent permitted by applicable law and are not intended to limit any mandatory rights recognized by law, including those relating to software interoperability where applicable.
 
 ---
 
 ## 10. Limited License to Use the Application
 
-The Developer grants the User a license that is:
+Subject to the *carve-out* set out in §§ 8 and 9 for third-party open-source components and for data and packages derived from Open Food Facts, the Developer grants the User a license that is:
 
-- personal;
+* personal;
+* limited;
+* non-exclusive;
+* revocable;
+* non-transferable;
 
-- limited;
+to use GlutiEnd solely for personal and lawful purposes.
 
-- non-exclusive;
+The license permits exclusively:
 
-- revocable;
-
-- non-transferable;
-
-to use GlutiEnd exclusively for lawful, personal purposes.
-
-The license exclusively allows:
-
-- access to the available features;
-
-- the use of the App in accordance with these Terms;
-
-- the consultation of the information provided.
+* access to available features;
+* use of the App in accordance with these Terms;
+* consultation of the information provided.
 
 This license does not entail any transfer of:
 
-- ownership of the App;
+* ownership of the App;
+* rights to the code;
+* rights to the algorithms;
+* rights to the UI;
+* commercial exploitation rights.
 
-- rights to the code;
-
-- rights to the algorithms;
-
-- rights to the UI;
-
-- economic exploitation rights.
-
-Any rights not expressly granted remain reserved by the Developer.
+All rights not expressly granted remain reserved to the Developer.
 
 ---
 
 ## 11. Availability, Updates, and Software Evolution
 
-### 11.1 Modifications and service evolution
+### 11.1 Service Modifications and Evolution
 
-The User acknowledges that GlutiEnd is a continuously evolving software.
+The User acknowledges that GlutiEnd is continuously evolving software.
 
-The Developer may modify, update, improve, suspend, or discontinue features of the App at any time, even without prior notice, when necessary for technical, organizational, security, or development reasons.
+The Developer may modify, update, improve, suspend, or discontinue features of the App at any time, even without notice, where necessary for technical, organizational, security, or development reasons.
 
 By way of example, the Developer may:
 
-- modify algorithms;
-
-- update components;
-
-- change operating modes;
-
-- introduce new features;
-
-- remove existing features;
-
-- temporarily suspend the service.
+* modify algorithms;
+* update components;
+* change operating methods;
+* introduce new features;
+* remove existing features;
+* temporarily suspend the service.
 
 The Developer does not guarantee:
 
-- continuous availability;
+* continuous availability;
+* complete absence of errors;
+* permanent compatibility with every device;
+* indefinite maintenance of all features.
 
-- the absolute absence of errors;
+Such modifications do not automatically entitle the User to compensation, refunds, or damages, to the maximum extent permitted by applicable law and without prejudice to the User's mandatory consumer rights.
 
-- permanent compatibility with every device;
+### 11.2 Offline Mode and Local Databases
 
-- the indefinite maintenance of all features.
+GlutiEnd may offer an offline usage mode that allows the User to use certain features of the Application without an active Internet connection.
 
-Such modifications do not automatically grant the User the right to compensation, refunds, or damages, to the maximum extent permitted by applicable law and without prejudice to the mandatory statutory rights of the User as a consumer.
+To enable offline use, the Application provides different regional and thematic local SQLite database packages (`gluten_free`, `euro_core`, `america_core`, `global_top`), characterized by different sizes and data volumes. Such packages are **databases derived from Open Food Facts** subject to the **ODbL 1.0** license (§ 5) and are hosted on **GitHub Releases** (and, on Web, routed through **Cloudflare Workers**). The User may choose and download the package best suited to their needs and available device storage space.
 
-### 11.2 Offline mode and local databases
+When an Internet connection is restored, the App may perform **automatic background synchronization and verification** to check or update products scanned offline and manage any obsolete or removed products ("tombstones"), in accordance with the User's network settings (**Wi-Fi Only** on Android / mobile data protection on Web).
 
-GlutiEnd may offer an offline mode that allows the User to use certain features of the Application without an active Internet connection.
+Clearing the cache may preserve products present in the user's history, while downloaded offline databases can be managed and deleted separately from **Settings**.
 
-To enable offline use, the Application may make available to the User different variants of a local database, characterized by different sizes and amounts of data. The User may choose and download the variant best suited to their needs and the available storage space on their device.
+The availability, content, size, number of packages, and features supported by offline databases may be modified, updated, restricted, or removed by the Developer at any time.
 
-The availability, content, sizes, number of variants, and features supported by offline databases may be modified, updated, limited, or removed by the Developer at any time.
-
-The data contained in the local database may also be less up to date than the data available online. The use of offline mode does not modify or diminish the User's obligations to personally and thoroughly verify the information stated on the original packaging of products prior to consumption.
+Data present in the local database (including any obsolete products pending verification) may also be outdated compared to data available online or labels on the market. Use of offline mode does not alter or diminish the User's obligation to personally and thoroughly verify the information printed on the original product packaging prior to consumption.
 
 ---
 
-## 12. Fair Use, Security, and Prohibition of Technical Abuse
+## 12. Proper Use of the Application, Security, and Prohibition of Technical Abuse
 
-The User agrees to use GlutiEnd in a fair and proper manner, in compliance with the law, these Terms, and the principles of good faith.
+The User agrees to use GlutiEnd properly, in compliance with the law, these Terms, and the principles of good faith.
 
-The User is obligated not to use the App in a way that compromises:
+The User must not use the App in any manner that compromises:
 
-- the security of the service;
+* service security;
+* Application availability;
+* integrity of IT systems;
+* the experience of other users;
+* quality of managed data.
 
-- the availability of the Application;
+Unless expressly authorized in writing by the Developer, it is strictly prohibited to:
 
-- the integrity of the IT systems;
+* carry out automated scraping of the App's data, interfaces, or features (without prejudice to permitted reuse of Open Food Facts datasets under the ODbL 1.0 / DbCL 1.0 / CC BY-SA 3.0 licenses);
+* use bots, crawlers, or automated tools to access the service;
+* **bypass or attempt to circumvent the daily rate limit (10 contributions/day) or the anti-overwrite check (`409`)** provided under § 7.6;
+* **engage in automated or coordinated abuse of reports or the report voting system** (§ 7.3);
+* **send unauthorized calls, forged tokens, or altered payloads to the Cloudflare Workers proxy (`glutiend-off-proxy`)**;
+* send an excessive or unreasonable number of requests to systems or APIs;
+* attempt to overload servers, databases, or infrastructures used by the App;
+* bypass security systems, authentication, or technical restrictions;
+* attempt to gain unauthorized access to data or restricted components;
+* interfere with the normal operation of the Application;
+* introduce malicious code, malware, or potentially harmful components;
+* perform reverse engineering, decompilation, or activities aimed at reconstructing the internal workings of the proprietary software (subject to the *carve-out* in §§ 8 and 9).
 
-- the experience of other users;
-
-- the quality of the managed data.
-
-It is strictly prohibited, without prior written authorization from the Developer, to:
-
-- perform automated scraping of data, interfaces, or features of the App;
-
-- use bots, crawlers, or automated tools to access the service;
-
-- send an excessive or unreasonable number of requests to the systems or APIs;
-
-- attempt to overload servers, databases, or infrastructures used by the App;
-
-- bypass security systems, authentication protocols, or technical limitations;
-
-- attempt to gain unauthorized access to data or confidential components;
-
-- interfere with the normal operation of the Application;
-
-- introduce malicious code, malware, or potentially harmful components;
-
-- perform reverse engineering, decompilation, or activities aimed at reconstructing the internal functioning of the App.
-
-Any behavior capable of compromising the security, stability, or availability of the service may result in the suspension or termination of the User's access, in addition to the possible exercise of legal remedies provided by applicable law.
+Any conduct capable of compromising service security, stability, or availability may result in suspension or termination of the User's access, in addition to any remedies provided by applicable law.
 
 ---
 
 ## 13. Electronic Communications
 
-The User agrees to receive electronic communications strictly necessary for the management of the relationship with the Developer and for the proper functioning of the App.
+The User agrees to receive electronic communications strictly necessary for managing the relationship with the Developer and ensuring the proper operation of the App.
 
-Such communications may involve:
+Such communications may concern:
 
-- technical updates;
+* technical updates;
+* security information;
+* changes to these Terms;
+* significant changes to App features;
+* administrative communications regarding the account;
+* information necessary for service management.
 
-- security-related information;
-
-- amendments to these Terms;
-
-- significant modifications to the App's features;
-
-- administrative communications related to the account;
-
-- information necessary for managing the service.
-
-These communications serve exclusively technical, administrative, or service-related purposes and do not automatically constitute commercial or promotional messages.
+Such communications serve solely technical, administrative, or service purposes and do not automatically constitute commercial or promotional communications.
 
 Any promotional communications will be subject to any consents required by applicable law.
 
@@ -695,163 +579,140 @@ Any promotional communications will be subject to any consents required by appli
 
 ## 14. External Services, Third-Party Infrastructure, and Providers
 
-For the operation of the App, services provided by third parties may be used, including, but not limited to:
+For the operation of the App, services provided by third parties may be used, including, by way of example:
 
-- authentication services;
+* authentication services;
+* cloud services;
+* external databases;
+* hosting services;
+* **GitHub Pages**;
+* **GitHub Releases** (for distribution and download of offline database packages);
+* **Firebase**;
+* **Cloudflare Workers and Cloudflare KV** (used both as a technical proxy on Web for requests to Open Food Facts and GitHub Releases — CORS and `User-Agent` handling — and across all platforms, Mobile and Web, to securely manage new product contributions, token verification, pseudonymization, rate-limiting, and any anti-abuse blocks);
+* **Open Food Facts** ([https://world.openfoodfacts.org](https://world.openfoodfacts.org), as target platform and database for lookups and contributions);
+* third-party APIs and technological infrastructures.
 
-- cloud services;
+The User acknowledges that such services are independently managed by their respective providers and subject to their own contractual terms, conditions of use, and privacy policies.
 
-- external databases;
+To the maximum extent permitted by applicable law and without prejudice to the User's mandatory consumer rights, the Developer is not liable for:
 
-- hosting services;
-
-- GitHub Pages;
-
-- Firebase;
-
-- third-party APIs and technological infrastructures.
-
-The User acknowledges that these services are independently managed by their respective providers and are subject to their specific contractual terms, conditions of use, and privacy policies.
-
-To the maximum extent permitted by applicable law and without prejudice to the mandatory statutory rights of the User as a consumer, the Developer is not responsible for:
-
-- temporary outages of external services;
-
-- malfunctions of providers;
-
-- technical modifications made by third parties;
-
-- suspension or termination of APIs;
-
-- changes in the conditions of external services;
-
-- loss of availability of infrastructures not directly controlled by the Developer.
+* temporary interruptions of external services;
+* provider malfunctions;
+* technical changes made by third parties;
+* suspension or termination of APIs;
+* changes to external service terms;
+* loss of availability of infrastructures not directly controlled by the Developer.
 
 ---
 
 ## 15. General Limitation of Liability
 
-To the maximum extent permitted by applicable law and without prejudice to the mandatory statutory rights of the User as a consumer, GlutiEnd is provided:
-
-**"AS IS"**   
-and  
+To the maximum extent permitted by applicable law and without prejudice to the mandatory rights of the User as a consumer, GlutiEnd is provided:
+**"AS IS"**
+and
 **"AS AVAILABLE"**.
 
-The Developer does not guarantee that:
+The Developer does not warrant that:
 
-- the App will be available without interruptions;
+* the App will be available without interruptions;
+* the service will be error-free;
+* all features will always be operational;
+* the data used will always be complete or up to date;
+* the results produced will always be free from inaccuracies;
+* the App will be compatible with every device or technical configuration.
 
-- the service will be error-free;
-
-- all features will always be fully operational;
-
-- the data used will always be complete or up-to-date;
-
-- the results produced will always be free from inaccuracies;
-
-- the App will be compatible with every device or technical configuration.
-
-The Developer shall not be held liable for damages arising from the use of the App, except in cases where such liability cannot be excluded or limited under applicable law.
+The Developer shall not be held liable for damages arising from use of the App, except in cases where such liability cannot be excluded or limited under applicable law.
 
 In particular, nothing in these Terms limits or excludes:
 
-- mandatory statutory rights granted to consumers by Italian and European law;
-
-- liability arising from willful misconduct or gross negligence where provided by law;
-
-- any other liability that cannot be legally excluded.
+* mandatory rights granted to consumers by Italian and European law;
+* liability arising from willful misconduct or gross negligence where provided by law;
+* as well as liability for death or personal injury resulting from an act or omission in cases where the law does not permit its exclusion or limitation;
+* any other liability that cannot legally be excluded.
 
 ---
 
 ## 16. Privacy Policy and Cookie Policy
 
-The processing of Users' personal data is governed by a specific **Privacy Policy**, which is a separate and independent document from these Terms.
+The processing of Users' personal data is governed by a specific **Privacy Policy**, a separate and independent document from these Terms.
 
 The Privacy Policy governs, among other aspects:
 
-- what personal data is collected;
+* what personal data is collected;
+* the purposes of processing;
+* how data is used and the cloud architectures involved;
+* any third-party services involved;
+* the rights granted to data subjects under applicable law.
 
-- the purposes of the processing;
-
-- the methods of data usage and the cloud architectures involved;
-
-- any third-party services involved;
-
-- the rights granted to data subjects under applicable law.
-
-Within the same Privacy Policy, all information regarding the use of technical cookies and local storage technologies (e.g., *SharedPreferences* or *LocalStorage*) is provided. These are used by the App strictly for technical and operational necessities, without any tracking for advertising purposes.
+Within the same Privacy Policy, all information is also provided regarding the use of technical cookies and local storage technologies (e.g., *SharedPreferences*, *LocalStorage*, or local SQLite databases), used by the App solely for technical and operational necessity, without any tracking for advertising purposes.
 
 These Terms and Conditions of Use:
 
-- do not replace the Privacy Policy;
+* do not replace the Privacy Policy;
+* do not constitute a privacy notice;
+* do not exhaustively govern the processing of personal data.
 
-- do not constitute a privacy notice;
-
-- do not exhaustively govern the processing of personal data.
-
-The User is invited to consult these documents prior to using the App.
+The User is invited to consult such documents before using the App.
 
 ---
 
-## 17. Amendments to the Terms
+## 17. Changes to the Terms
 
-The Developer reserves the right to modify, amend, or update these Terms at any time.
+The Developer reserves the right to modify, supplement, or update these Terms at any time.
 
-Modifications may become necessary, for example, due to:
+Changes may become necessary, by way of example, due to:
 
-- technical evolution of the App;
+* technical evolution of the App;
+* regulatory changes;
+* introduction of new features;
+* security requirements;
+* organizational updates.
 
-- regulatory changes;
+The updated version of the Terms will be identified by its version number and last updated date.
 
-- the introduction of new features;
+Changes will take effect upon publication through the App's official channels.
 
-- security requirements;
+In the event of substantial changes introducing new data flows or features (such as this Version 2.0), the App may require **renewed review or explicit in-app acceptance** before continuing to use the service or the new features.
 
-- organizational updates.
+In other cases, and to the extent permitted by applicable law, continued use of the Application following publication of changes constitutes acceptance of the new version of the Terms.
 
-The updated version of the Terms will be identified by the indication of the relevant version number and the date of the last update.
-
-Modifications will take effect upon their publication through the official channels of the App.
-
-Continued use of the Application following the publication of the modifications constitutes acceptance of the new version of the Terms.
-
-If the User does not intend to accept the modifications, they must discontinue the use of the App and may request the deletion of their account according to the provided procedures.
+If the User does not intend to accept the changes, they must stop using the App and may request deletion of their account according to the established procedures.
 
 ---
 
-## 18. Language of the Terms and Policies
+## 18. Language of Terms and Notices
 
-These Terms and Conditions of Use, as well as the Privacy Policy and any further legal documents related to the Application, were originally drafted in Italian. Any translations into other languages are provided strictly as a courtesy and for the convenience of Users. In the event of any discrepancies, inconsistencies, ambiguities, or interpretative conflicts between the Italian language version and any translated version, the Italian language version shall strictly prevail, to the maximum extent permitted by applicable law.
+These Terms and Conditions of Use, as well as the Privacy Policy and any further legal documents relating to the Application, are originally drafted in **Italian**. Any translations into other languages are provided solely as a courtesy and to facilitate understanding by Users. In the event of discrepancies, inconsistencies, ambiguities, or interpretive conflicts between the Italian version and any translated version, the Italian version shall prevail to the maximum extent permitted by applicable law.
 
 ---
 
 ## 19. Final Provisions
 
-If any provision of these Terms is declared null, void, invalid, or unenforceable by a competent authority, such circumstance shall not affect the validity of the remaining provisions (Severability Clause).
+If any provision of these Terms is declared null, invalid, or unenforceable by a competent authority, such circumstance shall not affect the validity of the remaining provisions.
 
-The remaining provisions will continue to have full force and effect to the maximum extent permitted by applicable law.
+The remaining provisions shall continue in full force and effect to the maximum extent permitted by applicable law.
 
-Any failure by the Developer to exercise a right provided under these Terms does not constitute a permanent waiver of that right.
+Any failure by the Developer to exercise a right provided under these Terms shall not constitute a permanent waiver thereof.
 
-These Terms constitute the entire agreement between the User and the Developer regarding the use of the App, limited to the aspects governed within this document.
+These Terms constitute the entire agreement between the User and the Developer regarding use of the App, limited to the matters governed herein.
 
 ---
 
 ## 20. Applicable Law and Jurisdiction
 
-These Terms are governed by **Italian law**, without prejudice to the mandatory provisions applicable under European Union law and Italian consumer protection laws.
+These Terms are governed by **Italian law**, without prejudice to mandatory provisions of European Union law and Italian consumer protection legislation.
 
-For Users who qualify as consumers under applicable law, the mandatory rules regarding territorial jurisdiction and consumer protection shall remain applicable.
+For Users qualifying as consumers under applicable law, mandatory rules regarding territorial jurisdiction and consumer protection remain applicable.
 
-For Users who do not hold such qualification, any disputes arising from the interpretation, execution, or validity of these Terms shall be governed by Italian law and submitted to the competent court according to the applicable provisions.
+For Users not qualifying as consumers, any disputes arising from the interpretation, performance, or validity of these Terms shall be governed by Italian law and submitted to the competent court in accordance with applicable provisions.
 
 ---
 
-## Contacts
+## Contact
 
 **Application:** GlutiEnd
 
 **Developer:** Emanuele Ciotola
 
-**Support E-mail:**  
-[supporto-gscanner@googlegroups.com](mailto:supporto-gscanner@googlegroups.com)
+**Support e-mail:**
+**[supporto-glutiend@googlegroups.com](mailto:supporto-glutiend@googlegroups.com)**
